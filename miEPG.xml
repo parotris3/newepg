@@ -14969,16 +14969,6 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261130060000 +0000" stop="20261130075700 +0000" channel="Pluto TV Cine Comedia">
-    <title>El Gruñón</title>
-    <episode-num system="original-air-date">20140101000000 +0000</episode-num>
-    <desc>Un arisco anciano choca con su nuera cuando, a consecuencia de una caída, tenga que trasladarse a vivir con la familia de su hijo a Helsinki. Su nuera es una mujer de carrera que no tiene tiempo para perder con un cascarrabias.</desc>
-    <icon src="https://images.pluto.tv/episodes/61c1dda042817b001a8bb049/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20140101</date>
-    <series-id system="pluto">61c1dd9b42817b001a8bb043</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
-  </programme>
   <programme start="20261130075700 +0000" stop="20261130092500 +0000" channel="Pluto TV Cine Comedia">
     <title>Mafalda, la película</title>
     <episode-num system="original-air-date">19820101000000 +0000</episode-num>
@@ -14986,8 +14976,8 @@
     <icon src="https://images.pluto.tv/episodes/62384c94ff21e500131cb5c5/poster_1768609084924.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19820101</date>
     <series-id system="pluto">62384c93ff21e500131cb5be</series-id>
-    <category>Movie</category>
     <category>Animated</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
   <programme start="20261130092500 +0000" stop="20261130110449 +0000" channel="Pluto TV Cine Comedia">
@@ -14997,8 +14987,8 @@
     <icon src="https://images.pluto.tv/episodes/697351e4f65a7c96c689128f/poster_1769165284842.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20081208</date>
     <series-id system="pluto">697351e3f65a7c96c689126f</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130110449 +0000" stop="20261130124008 +0000" channel="Pluto TV Cine Comedia">
     <title>3 Holiday Tails</title>
@@ -15007,8 +14997,8 @@
     <icon src="https://images.pluto.tv/episodes/6964f489262748e8585cc1ee/poster_1768223885101.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20131124</date>
     <series-id system="pluto">6964f488262748e8585cc1ce</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130124008 +0000" stop="20261130135608 +0000" channel="Pluto TV Cine Comedia">
     <title>Nicky Deuce</title>
@@ -15027,9 +15017,9 @@
     <icon src="https://images.pluto.tv/episodes/63d2481af97d0100131e0fbc/poster_1769036042412.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20050101</date>
     <series-id system="pluto">63d24818f97d0100131e0f9d</series-id>
-    <category>Dark Humor &amp; Black Comedies</category>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
+    <category>Dark Humor &amp; Black Comedies</category>
   </programme>
   <programme start="20261130152608 +0000" stop="20261130165101 +0000" channel="Pluto TV Cine Comedia">
     <title>Juerga de mamis</title>
@@ -15038,8 +15028,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b3d24ffc6644289c4e65a/poster_1779121445229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">6a0b3d23ffc6644289c4e63b</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130165101 +0000" stop="20261130184518 +0000" channel="Pluto TV Cine Comedia">
     <title>La felicidad nunca viene sola</title>
@@ -15048,8 +15038,8 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130184518 +0000" stop="20261130201801 +0000" channel="Pluto TV Cine Comedia">
     <title>Aprendiz de gigoló</title>
@@ -15058,8 +15048,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130831</date>
     <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130201801 +0000" stop="20261130214401 +0000" channel="Pluto TV Cine Comedia">
     <title>Animales en apuros</title>
@@ -15068,8 +15058,8 @@
     <icon src="https://images.pluto.tv/episodes/62384c6aff21e500131cb0a0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">62384c69ff21e500131cb099</series-id>
-    <category>Movie</category>
     <category>Animated</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
   <programme start="20261130214401 +0000" stop="20261130231701 +0000" channel="Pluto TV Cine Comedia">
@@ -15079,29 +15069,31 @@
     <icon src="https://images.pluto.tv/episodes/61aa2e4460119800132546c8/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">61aa2e4260119800132546c2</series-id>
-    <category>Movie</category>
     <category>Animated</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
-  <programme start="20261130050827 +0000" stop="20261130064110 +0000" channel="Pluto TV Cine Comedias Románticas">
-    <title>Aprendiz de gigoló</title>
-    <episode-num system="original-air-date">20130831000000 +0000</episode-num>
-    <desc>Un hombre convence a su amigo para trabajar como gigoló, lo que provoca situaciones cómicas y complicadas.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130831</date>
-    <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
+  <programme start="20261130231701 +0000" stop="20261201005201 +0000" channel="Pluto TV Cine Comedia">
+    <title>Mision Katmandú</title>
+    <episode-num system="original-air-date">20170101000000 +0000</episode-num>
+    <desc>Nelly es una detective novata y Simon es un investigador de ciencia que deben trabajar juntos en una loca aventura para probar la existencia del Yeti.</desc>
+    <icon src="https://images.pluto.tv/episodes/62384c64ff21e500131cafaa/poster_1768608736699.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170101</date>
+    <series-id system="pluto">62384c63ff21e500131cafa3</series-id>
+    <category>Animated</category>
     <category>Movie</category>
-    <category>Comedy</category>
+    <category>Children</category>
   </programme>
-  <programme start="20261130064110 +0000" stop="20261130083527 +0000" channel="Pluto TV Cine Comedias Románticas">
-    <title>La felicidad nunca viene sola</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un músico conoce a una mujer con una vida muy distinta y ambos se enamoran.</desc>
-    <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
+  <programme start="20261201005201 +0000" stop="20261201023401 +0000" channel="Pluto TV Cine Comedia">
+    <title>Kika Superbruja: El viaje a Mandolán</title>
+    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
+    <desc>En esta ocasión veremos cómo Kika tiene problemas para compaginar su vida como bruja con su familia. Será entonces cuando el visir de Mandolán, que quiere convertirse en rey, solicite su ayuda, para acabar con la maldición que se cierne sobre el trono.</desc>
+    <icon src="https://images.pluto.tv/episodes/62384c9cff21e500131cb6ce/poster_1768608770046.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110101</date>
+    <series-id system="pluto">62384c9bff21e500131cb6c7</series-id>
     <category>Movie</category>
-    <category>Comedy</category>
+    <category>Children</category>
+    <category>Family Classics</category>
   </programme>
   <programme start="20261130083527 +0000" stop="20261130102127 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>Luna Nueva</title>
@@ -15110,9 +15102,9 @@
     <icon src="https://images.pluto.tv/episodes/6114cd6fdf179f0013199224/poster_1768605124257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19400101</date>
     <series-id system="pluto">6114cd6edf179f001319921e</series-id>
+    <category>Comedy</category>
     <category>Screwball</category>
     <category>Movie</category>
-    <category>Comedy</category>
   </programme>
   <programme start="20261130102127 +0000" stop="20261130120827 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>Bodas Reales</title>
@@ -15121,8 +15113,8 @@
     <icon src="https://images.pluto.tv/episodes/615eaac974755c001a4c9eb9/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19510101</date>
     <series-id system="pluto">615eaac874755c001a4c9eb3</series-id>
-    <category>Movie</category>
     <category>Musical</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130120827 +0000" stop="20261130133327 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>La reina de Nueva York: La reina de Nueva York</title>
@@ -15131,8 +15123,8 @@
     <icon src="https://images.pluto.tv/episodes/62384c8cff21e500131cb48d/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">62384c8bff21e500131cb486</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Courtroom Drama</category>
   </programme>
   <programme start="20261130133327 +0000" stop="20261130151627 +0000" channel="Pluto TV Cine Comedias Románticas">
@@ -15142,9 +15134,9 @@
     <icon src="https://images.pluto.tv/episodes/63ce6a1a5b790200141046d3/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">63ce6a185b790200141046b4</series-id>
-    <category>Movie</category>
     <category>Romance</category>
     <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130151627 +0000" stop="20261130165131 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>A Christmas Kiss</title>
@@ -15153,8 +15145,8 @@
     <icon src="https://images.pluto.tv/episodes/6964f48c262748e8585d36ac/poster_1768223885398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6964f48b262748e8585d368c</series-id>
-    <category>Movie</category>
     <category>Romance</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130165131 +0000" stop="20261130182831 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>Christmas Mail</title>
@@ -15163,9 +15155,9 @@
     <icon src="https://images.pluto.tv/episodes/5f4ab3c5fa72a5001a5f7919/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4ab3c3fa72a5001a5f7913</series-id>
-    <category>Movie</category>
     <category>Romance</category>
     <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130182831 +0000" stop="20261130201831 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>Amanece En Edimburgo</title>
@@ -15174,8 +15166,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4e17f7fa72a5001a5fa1f0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4e17f6fa72a5001a5fa1e8</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130201831 +0000" stop="20261130220314 +0000" channel="Pluto TV Cine Comedias Románticas">
     <title>La segunda oportunidad</title>
@@ -15184,29 +15176,29 @@
     <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
-  </programme>
-  <programme start="20261130043045 +0000" stop="20261130065445 +0000" channel="Pluto TV Cine Romántico">
-    <title>La señorita Julia</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
     <category>Movie</category>
-    <category>Comedy</category>
   </programme>
-  <programme start="20261130065445 +0000" stop="20261130082851 +0000" channel="Pluto TV Cine Romántico">
-    <title>Hierro 3</title>
+  <programme start="20261130220314 +0000" stop="20261130234510 +0000" channel="Pluto TV Cine Comedias Románticas">
+    <title>Los líos de Gray</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Tae-suk, que okupa casas, encuentra a Sun-hwa, maltratada por su marido. Ella se une a su vida errante hasta que son descubiertos. Tras ser encarcelado, él la busca para recuperarla.</desc>
-    <icon src="https://images.pluto.tv/episodes/698b0a132d86f8753525c984/poster_1770719764438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>Gray y Sam (Heather Graham y Tom Cavanagh) son hermanos, pero tan compatibles e inseparables que la gente cree que son pareja.</desc>
+    <icon src="https://images.pluto.tv/episodes/6735dc77b7ea5e0013a6b8e6/poster_1768606204192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">698b0a112d86f8753525c964</series-id>
+    <series-id system="pluto">6735dc76b7ea5e0013a6b8c5</series-id>
+    <category>Romance</category>
+    <category>Romantic comedy</category>
     <category>Movie</category>
-    <category>Drama</category>
-    <category>Independent Drama</category>
+  </programme>
+  <programme start="20261130234510 +0000" stop="20261201014215 +0000" channel="Pluto TV Cine Comedias Románticas">
+    <title>Algo Prestado</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Las amistades se ponen a prueba y los secretos salen a la luz cuando Rachel, soltera recalcitrante, se enamora de Dex, el prometido de su mejor amiga Darcy.</desc>
+    <icon src="https://images.pluto.tv/episodes/675824d22678a500143c745a/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">675824d02678a500143c7439</series-id>
+    <category>Romance</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130082851 +0000" stop="20261130103251 +0000" channel="Pluto TV Cine Romántico">
     <title>Happy End</title>
@@ -15215,8 +15207,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0436b28f1d30013ed38eb/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0436a28f1d30013ed38e5</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Independent Drama</category>
   </programme>
   <programme start="20261130103251 +0000" stop="20261130125651 +0000" channel="Pluto TV Cine Romántico">
@@ -15226,8 +15218,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130125651 +0000" stop="20261130145151 +0000" channel="Pluto TV Cine Romántico">
     <title>En tránsito</title>
@@ -15236,9 +15228,9 @@
     <icon src="https://images.pluto.tv/episodes/60d2d7cdfad1f80013b32b9e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180615</date>
     <series-id system="pluto">60d2d7cdfad1f80013b32b98</series-id>
-    <category>Biographical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261130145151 +0000" stop="20261130163551 +0000" channel="Pluto TV Cine Romántico">
     <title>El amor es extraño</title>
@@ -15247,8 +15239,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0437628f1d30013ed3c18/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20141107</date>
     <series-id system="pluto">60d0437628f1d30013ed3c12</series-id>
-    <category>Movie</category>
     <category>Romance</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130163551 +0000" stop="20261130184823 +0000" channel="Pluto TV Cine Romántico">
     <title>Señor y Señora Adelman</title>
@@ -15257,9 +15249,9 @@
     <icon src="https://images.pluto.tv/episodes/64d1fd0cb97a1e0013cb03e9/poster_1769044728282.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190212</date>
     <series-id system="pluto">64d1fd0bb97a1e0013cb03c5</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
     <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130184823 +0000" stop="20261130201737 +0000" channel="Pluto TV Cine Romántico">
     <title>El permiso</title>
@@ -15268,9 +15260,9 @@
     <icon src="https://images.pluto.tv/episodes/6502cb92c5645000137ea73a/poster_1768608345432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">6502cb90c5645000137ea71b</series-id>
-    <category>Dark Humor &amp; Black Comedies</category>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
+    <category>Dark Humor &amp; Black Comedies</category>
   </programme>
   <programme start="20261130201737 +0000" stop="20261130215020 +0000" channel="Pluto TV Cine Romántico">
     <title>Aprendiz de gigoló</title>
@@ -15279,8 +15271,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130831</date>
     <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130215020 +0000" stop="20261130233503 +0000" channel="Pluto TV Cine Romántico">
     <title>La segunda oportunidad</title>
@@ -15289,30 +15281,18 @@
     <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
-  </programme>
-  <programme start="20261130045001 +0000" stop="20261130063759 +0000" channel="Pluto TV Cine Drama">
-    <title>La sombra del cazador</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un joven periodista, un cámara y un desacreditado corresponsal de guerra emprenden una misión no autorizada para encontrar al delincuente de guerra más buscado de Bosnia.</desc>
-    <icon src="https://images.pluto.tv/episodes/67582a8b091e240013522ebd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">67582a89091e240013522e9c</series-id>
     <category>Movie</category>
-    <category>Drama</category>
-    <category>Independent Drama</category>
   </programme>
-  <programme start="20261130063759 +0000" stop="20261130082923 +0000" channel="Pluto TV Cine Drama">
-    <title>La ola</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>El experimento de un profesor de instituto para demostrar a sus alumnos cómo es la vida bajo una dictadura se descontrola terriblemente cuando forma una unidad social con vida propia.</desc>
-    <icon src="https://images.pluto.tv/episodes/679b88b578a22200133892f5/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">679b88b378a22200133892d1</series-id>
+  <programme start="20261130233503 +0000" stop="20261201011001 +0000" channel="Pluto TV Cine Romántico">
+    <title>Love After Love</title>
+    <episode-num system="original-air-date">20180330000000 +0000</episode-num>
+    <desc>Tras la muerte de su padre, dos hijos se enfrentan a las pruebas de sus propias vidas mientras ven a su madre explorar sus propios comienzos.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180330</date>
+    <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
+    <category>Comedy</category>
     <category>Movie</category>
-    <category>Drama</category>
-    <category>Independent Drama</category>
   </programme>
   <programme start="20261130082923 +0000" stop="20261130100900 +0000" channel="Pluto TV Cine Drama">
     <title>Irrational Man</title>
@@ -15321,9 +15301,9 @@
     <icon src="https://images.pluto.tv/episodes/67371fe7a7fde5001326babc/poster_1779180383436.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20150709</date>
     <series-id system="pluto">67371fe5a7fde5001326ba9b</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
     <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130100900 +0000" stop="20261130122230 +0000" channel="Pluto TV Cine Drama">
     <title>La casa de la esperanza</title>
@@ -15332,9 +15312,9 @@
     <icon src="https://images.pluto.tv/episodes/672dcaa24ad856001364e565/poster_1769190483091.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">672dcaa04ad856001364e544</series-id>
-    <category>Historical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Historical Drama</category>
   </programme>
   <programme start="20261130122230 +0000" stop="20261130141648 +0000" channel="Pluto TV Cine Drama">
     <title>Negación</title>
@@ -15343,9 +15323,9 @@
     <icon src="https://images.pluto.tv/episodes/673c49ba882f6d0013a70e7c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">673c49b8882f6d0013a70e5b</series-id>
-    <category>Biographical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261130141648 +0000" stop="20261130160405 +0000" channel="Pluto TV Cine Drama">
     <title>Juana de Arco</title>
@@ -15358,8 +15338,8 @@
     <series-id system="pluto">68ef5b8833c9798391286c00</series-id>
     <sub-title>Parte 1</sub-title>
     <category>Action</category>
-    <category>Adventure</category>
     <category>Series</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261130160405 +0000" stop="20261130175102 +0000" channel="Pluto TV Cine Drama">
     <title>Juana de Arco</title>
@@ -15372,8 +15352,8 @@
     <series-id system="pluto">68ef5b8833c9798391286c00</series-id>
     <sub-title>Parte 2</sub-title>
     <category>Action</category>
-    <category>Adventure</category>
     <category>Series</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261130175102 +0000" stop="20261130193202 +0000" channel="Pluto TV Cine Drama">
     <title>Hitler: El ascenso del mal - Parte 1</title>
@@ -15408,20 +15388,31 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/63b6b8f4eb85c500133195e5/poster_1769038563559.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">63b6b8f3eb85c500133195dd</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Foreign Drama</category>
   </programme>
-  <programme start="20261130055510 +0000" stop="20261130074710 +0000" channel="Pluto TV Cine Clásico">
-    <title>Las manos de Orlac</title>
-    <episode-num system="original-air-date">19240101000000 +0000</episode-num>
-    <desc>Un famoso pianista pierde ambas manos en un accidente. Sin saberlo le ponen nuevas manos que una vez fueron las de un asesino.</desc>
-    <icon src="https://images.pluto.tv/episodes/615eaaeb74755c001a4ca357/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19240101</date>
-    <series-id system="pluto">615eaaea74755c001a4ca351</series-id>
-    <category>Biographical Drama</category>
-    <category>Movie</category>
+  <programme start="20261130225202 +0000" stop="20261201004002 +0000" channel="Pluto TV Cine Drama">
+    <title>El Malquerido</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Felipe Pirela, conocido como el Bolerista de América, revive su historia. Desde que era solo un niño pobre con talento para la música, hasta ser el cantante de Boleros más famoso de la historia.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fc5256d0dddaf0013b5eeb8/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">5fc5256d0dddaf0013b5eeb6</series-id>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
+  </programme>
+  <programme start="20261201004002 +0000" stop="20261201022502 +0000" channel="Pluto TV Cine Drama">
+    <title>La Familia Reyna</title>
+    <episode-num system="original-air-date">20160602000000 +0000</episode-num>
+    <desc>Isaac es un empresario agricultor, jefe de dos casas. Está orgulloso de su éxito, casi como si fuera el propietario de todo el Valle de Costanza, a expensas de su propia familia. Todo cambia cuando Ismael, su hijo mayor y descarado, vuelve a casa.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fc5269ea41cb3001329702f/poster_1793206084972.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160602</date>
+    <series-id system="pluto">5fc5269ea41cb3001329702d</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261130074710 +0000" stop="20261130092110 +0000" channel="Pluto TV Cine Clásico">
     <title>La cicatriz</title>
@@ -15430,8 +15421,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/615eaaba74755c001a4c9c43/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19480101</date>
     <series-id system="pluto">615eaab574755c001a4c9c2d</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130092110 +0000" stop="20261130104910 +0000" channel="Pluto TV Cine Clásico">
     <title>Los Viajes de Gulliver</title>
@@ -15450,9 +15441,9 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/61640f7cf3593c001aa34b25/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19410101</date>
     <series-id system="pluto">61640f7bf3593c001aa34b1f</series-id>
-    <category>Biographical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261130130310 +0000" stop="20261130151510 +0000" channel="Pluto TV Cine Clásico">
     <title>El extraño amor de Martha Ivers</title>
@@ -15461,8 +15452,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/615eaaf674755c001a4ca41f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19460101</date>
     <series-id system="pluto">615eaaf474755c001a4ca419</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130151510 +0000" stop="20261130170410 +0000" channel="Pluto TV Cine Clásico">
     <title>La promesa verde: La tierra prometida</title>
@@ -15471,9 +15462,9 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/615eaae874755c001a4ca294/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19490101</date>
     <series-id system="pluto">615eaae774755c001a4ca28e</series-id>
-    <category>Biographical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261130170410 +0000" stop="20261130183210 +0000" channel="Pluto TV Cine Clásico">
     <title>De Repente</title>
@@ -15482,8 +15473,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/615eaae074755c001a4ca1f7/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19540101</date>
     <series-id system="pluto">615eaadf74755c001a4ca1f1</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130183210 +0000" stop="20261130204510 +0000" channel="Pluto TV Cine Clásico">
     <title>La última vez que vi París</title>
@@ -15505,15 +15496,25 @@ sobrevivir a las duras condiciones.</desc>
     <category>Movie</category>
     <category>Drama</category>
   </programme>
-  <programme start="20261130054631 +0000" stop="20261130074501 +0000" channel="Pluto TV Cine Estelar">
-    <title>Afterglow</title>
-    <episode-num system="original-air-date">19970511000000 +0000</episode-num>
-    <desc>En Montreal, Jeffrey está a punto de cerrar otro negocio. Su esposa Marianne se siente frustrada por no poder ser madre. En la ciudad, vive Lucky, que está casado con Phyllis. Cuando Marianne contrata a Lucky, la vida de los 4 dará un giro.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a0af401fcc735ec75f24dab/poster_1779102722132.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19970511</date>
-    <series-id system="pluto">6a0af400fcc735ec75f24d8a</series-id>
+  <programme start="20261130222710 +0000" stop="20261201001410 +0000" channel="Pluto TV Cine Clásico">
+    <title>Diez negritos</title>
+    <episode-num system="original-air-date">19460101000000 +0000</episode-num>
+    <desc>Adaptación de la novela homónima de Agatha Christie. Un misterioso personaje invita a diez personas a pasar un fin de semana en una isla, pero, cuando llegan, el anfitrión no está...</desc>
+    <icon src="https://images.pluto.tv/episodes/61a4a4feeeb8a3001307b6ea/poster_1769040362083.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19460101</date>
+    <series-id system="pluto">61a4a4fdeeb8a3001307b6e4</series-id>
     <category>Movie</category>
-    <category>Comedy</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261201001410 +0000" stop="20261201013725 +0000" channel="Pluto TV Cine Clásico">
+    <title>El rifle de Kentucky</title>
+    <episode-num system="original-air-date">19550427000000 +0000</episode-num>
+    <desc>Un hombre escolta un vagón lleno de rifles Kentucky a través del territorio indio y debe encontrar la manera de pasar sin perder los rifles ante los indios. Por desgracia, los indios lo saben y dan un ultimátum a los ocupantes: o los fusiles o sus vidas</desc>
+    <icon src="https://images.pluto.tv/episodes/6aee1169bb38bb9fe9a919da/poster_1793986922003.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19550427</date>
+    <series-id system="pluto">6aee1168bb38bb9fe9a919ba</series-id>
+    <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130074501 +0000" stop="20261130092944 +0000" channel="Pluto TV Cine Estelar">
     <title>La segunda oportunidad</title>
@@ -15522,8 +15523,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130092944 +0000" stop="20261130114613 +0000" channel="Pluto TV Cine Estelar">
     <title>El duodécimo hombre</title>
@@ -15532,8 +15533,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20171225</date>
     <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Foreign Drama</category>
   </programme>
   <programme start="20261130114613 +0000" stop="20261130133750 +0000" channel="Pluto TV Cine Estelar">
@@ -15543,9 +15544,9 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/64fb00203b20050013642af0/poster_1770802019744.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">64fb001e3b20050013642ad1</series-id>
-    <category>Movie</category>
     <category>Drama</category>
     <category>War Drama</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130133750 +0000" stop="20261130151246 +0000" channel="Pluto TV Cine Estelar">
     <title>Decisión</title>
@@ -15554,8 +15555,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/6ae0ae69eb2f854555ebcdae/poster_1793109610045.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19810101</date>
     <series-id system="pluto">6ae0ae68eb2f854555ebcd8e</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Independent Drama</category>
   </programme>
   <programme start="20261130151246 +0000" stop="20261130175346 +0000" channel="Pluto TV Cine Estelar">
@@ -15576,9 +15577,9 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/672dcaa24ad856001364e565/poster_1769190483091.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">672dcaa04ad856001364e544</series-id>
-    <category>Historical Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Historical Drama</category>
   </programme>
   <programme start="20261130200716 +0000" stop="20261130214653 +0000" channel="Pluto TV Cine Estelar">
     <title>Irrational Man</title>
@@ -15587,9 +15588,9 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/67371fe7a7fde5001326babc/poster_1779180383436.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20150709</date>
     <series-id system="pluto">67371fe5a7fde5001326ba9b</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
     <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130214653 +0000" stop="20261130233453 +0000" channel="Pluto TV Cine Estelar">
     <title>El reportero: la leyenda de Ron Burgundy</title>
@@ -15598,29 +15599,19 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/5f6062e75e6bed001a9cb3f2/poster_1780318082079.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f6062e65e6bed001a9cb3ea</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
     <category>Romantic comedy</category>
-  </programme>
-  <programme start="20261130044912 +0000" stop="20261130062810 +0000" channel="Pluto TV Cine Acción">
-    <title>Gangster Nº 1</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un mafioso recuerda su ascenso en el Londres de los años sesenta. La ambición y la envidia lo llevan a traicionar a su mentor, Freddie Mays, para convertirse en el gánster más temido de la ciudad.</desc>
-    <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
-    <category>Action</category>
-    <category>Adventure</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261130062810 +0000" stop="20261130085043 +0000" channel="Pluto TV Cine Acción">
-    <title>El gran golpe</title>
+  <programme start="20261130233453 +0000" stop="20261201014453 +0000" channel="Pluto TV Cine Estelar">
+    <title>Los amos de la noticia</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Una banda liderada por Macao Park planea un gran golpe en un casino. Pero sin honor entre ladrones, cada uno trama su propio plan para quedarse con el botín.</desc>
-    <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>The wait is over! Ron Burgundy is back! After losing his job, Ron reassembles the news team and squares off against a new rival in the comedy that critics are calling “one of the funniest movies of the year!”*Richard Roeper, CHICAGO SUN TIMES</desc>
+    <icon src="https://images.pluto.tv/episodes/5f5f3a3da93c29001ae12676/poster_1780317721620.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">698b0656aa2e52840230d750</series-id>
-    <category>Thriller</category>
+    <series-id system="pluto">5f5f3a3ca93c29001ae1266e</series-id>
+    <category>Comedy</category>
+    <category>Romantic comedy</category>
     <category>Movie</category>
   </programme>
   <programme start="20261130085043 +0000" stop="20261130102531 +0000" channel="Pluto TV Cine Acción">
@@ -15630,8 +15621,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/695b88d16a5d6e3860f6034a/poster_1767606482877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b88d06a5d6e3860f6032a</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130102531 +0000" stop="20261130120711 +0000" channel="Pluto TV Cine Acción">
     <title>Hiena salvaje</title>
@@ -15641,8 +15632,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>19790101</date>
     <series-id system="pluto">655cc5f02085480014d22a94</series-id>
     <category>Action</category>
-    <category>Movie</category>
     <category>Action Comedies</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130120711 +0000" stop="20261130133233 +0000" channel="Pluto TV Cine Acción">
     <title>El super chef</title>
@@ -15652,8 +15643,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>19970131</date>
     <series-id system="pluto">655cbee81d1d8e00135eca20</series-id>
     <category>Action</category>
-    <category>Movie</category>
     <category>Action Comedies</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130133233 +0000" stop="20261130151131 +0000" channel="Pluto TV Cine Acción">
     <title>Gangster Nº 1</title>
@@ -15683,8 +15674,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20171225</date>
     <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Foreign Drama</category>
   </programme>
   <programme start="20261130193200 +0000" stop="20261130211000 +0000" channel="Pluto TV Cine Acción">
@@ -15694,8 +15685,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/62876b04e26cc40014b2b7e5/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120101</date>
     <series-id system="pluto">62876b03e26cc40014b2b7de</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130211000 +0000" stop="20261130223956 +0000" channel="Pluto TV Cine Acción">
     <title>EFC Combate Extremo</title>
@@ -15708,26 +15699,25 @@ sobrevivir a las duras condiciones.</desc>
     <category>Adventure</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261130043739 +0000" stop="20261130072839 +0000" channel="Pluto TV Western">
-    <title>¡Agáchate, maldito!</title>
-    <episode-num system="original-air-date">19710101000000 +0000</episode-num>
-    <desc>Un bandido de mala muerte y un experto en explosivos del IRA se rebelan contra el gobierno existente y se convierten en héroes de la Revolución Mexicana.</desc>
-    <icon src="https://images.pluto.tv/episodes/636e449936d64a00145940ea/poster_1769194449083.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19710101</date>
-    <series-id system="pluto">636e449836d64a00145940e2</series-id>
+  <programme start="20261130223956 +0000" stop="20261201002431 +0000" channel="Pluto TV Cine Acción">
+    <title>Cruzando el límite</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Cuando un famoso delincuente se ve obligado a regresar a Londres, un inspector tiene una última oportunidad de acabar con el hombre al que siempre ha perseguido.</desc>
+    <icon src="https://images.pluto.tv/episodes/67371ff6a7fde5001326bd50/poster_1768605484595.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">67371ff4a7fde5001326bd30</series-id>
+    <category>Action</category>
     <category>Movie</category>
-    <category>Western</category>
   </programme>
-  <programme start="20261130072839 +0000" stop="20261130085758 +0000" channel="Pluto TV Western">
-    <title>El discípulo del diablo</title>
-    <episode-num system="original-air-date">19590101000000 +0000</episode-num>
-    <desc>Adaptación de una obra de Bernard Shaw basada en hechos ocurridos en 1777. Durante la Guerra de Independencia de los EEUU surgió una estrecha amistad entre un colono americano y un pastor protestante inglés.</desc>
-    <icon src="https://images.pluto.tv/episodes/64fee969020c540013075227/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19590101</date>
-    <series-id system="pluto">64fee968020c540013075209</series-id>
+  <programme start="20261201002431 +0000" stop="20261201022814 +0000" channel="Pluto TV Cine Acción">
+    <title>ISRA-88</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un científico y un piloto se ofrecen voluntarios para una misión de alto nivel destinada a llegar al fin del universo. Después de 13 años, la nave se estrella en el fin del universo y se adentra en lo desconocido.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a2827a5a87694f996fd4c17/poster_1781016486208.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6a2827a3a87694f996fd4bf7</series-id>
     <category>Movie</category>
-    <category>Best of British Humor</category>
-    <category>Comedy</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130085758 +0000" stop="20261130105513 +0000" channel="Pluto TV Western">
     <title>Arenas de muerte</title>
@@ -15736,8 +15726,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/695b7d91b259a78ff014953f/poster_1767659771863.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b7d90b259a78ff014951f</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130105513 +0000" stop="20261130124148 +0000" channel="Pluto TV Western">
     <title>El pastor de las colinas</title>
@@ -15746,8 +15736,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/695b8a39262748e85832d232/poster_1767615056097.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b8a38262748e85832d212</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130124148 +0000" stop="20261130141107 +0000" channel="Pluto TV Western">
     <title>El discípulo del diablo</title>
@@ -15756,8 +15746,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/695b984bb80a4827e029aa71/poster_1767610450211.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b984ab80a4827e029aa51</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130141107 +0000" stop="20261130171929 +0000" channel="Pluto TV Western">
     <title>Coraje de mujer</title>
@@ -15766,8 +15756,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/655b5c8d12fb500013177dee/poster_1769187962021.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">655b5c8b12fb500013177dcf</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130171929 +0000" stop="20261130185126 +0000" channel="Pluto TV Western">
     <title>La ruta de Denver</title>
@@ -15776,8 +15766,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/655b7a112f9f5b0013e61af9/poster_1782275778515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19551122</date>
     <series-id system="pluto">655b7a102f9f5b0013e61adb</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130185126 +0000" stop="20261130205426 +0000" channel="Pluto TV Western">
     <title>El día de la ira</title>
@@ -15786,8 +15776,8 @@ sobrevivir a las duras condiciones.</desc>
     <icon src="https://images.pluto.tv/episodes/6372390ddf7dfa001350daaa/poster_1768600453518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19670101</date>
     <series-id system="pluto">6372390cdf7dfa001350daa3</series-id>
-    <category>Movie</category>
     <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130205426 +0000" stop="20261130224826 +0000" channel="Pluto TV Western">
     <title>El gran silencio</title>
@@ -15800,31 +15790,25 @@ sobrevivir a las duras condiciones.</desc>
     <category>Adventure</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261130041500 +0000" stop="20261130060800 +0000" channel="Poirot y Miss Marple">
-    <title>Agatha Christie: Poirot ES: Maldad bajo el sol</title>
-    <episode-num system="onscreen">S08E801</episode-num>
-    <episode-num system="pluto">64903261fafd830013ecff33</episode-num>
+  <programme start="20261130224826 +0000" stop="20261201012143 +0000" channel="Pluto TV Western">
+    <title>El rostro impenetrable</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Hércules Poirot pasa sus vacaciones en una pequeña isla, estación balnearia del sur de Inglaterra, donde comparte un tranquilo hotel con otros turistas. Uno de ellos, la bella actriz Arlena Marshall.</desc>
-    <icon src="https://images.pluto.tv/series/648192f0662d03001b575fa0/tile_1786012561886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <desc>Tras el atraco a un banco fronterizo, Johnny Río es traicionado por Dad, su mejor amigo. Apresado por la policía mexicana, pasa cinco amargos años en la prision de Sonora, durante los cuales, vive obsesionado con la idea de vengarse del traidor.</desc>
+    <icon src="https://images.pluto.tv/episodes/656f0dfd1d1d8e0013e5e02c/poster_1782272167707.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">648192f0662d03001b575fa0</series-id>
-    <sub-title>Maldad bajo el sol</sub-title>
-    <category>Thriller</category>
-    <category>Series</category>
+    <series-id system="pluto">656f0dfa1d1d8e0013e5e00e</series-id>
+    <category>Western</category>
+    <category>Movie</category>
   </programme>
-  <programme start="20261130060800 +0000" stop="20261130075100 +0000" channel="Poirot y Miss Marple">
-    <title>Agatha Christie: Miss Marple ES: El misterio de Pale Horse</title>
-    <episode-num system="onscreen">S05E501</episode-num>
-    <episode-num system="pluto">64ad3a716315810013f369f9</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>La señorita Marple recibe una misteriosa carta de un viejo amigo, el padre Gorman, el mismo día que él muere. En la carta hay una serie de nombres y un pasaje de la Biblia.</desc>
-    <icon src="https://images.pluto.tv/series/64abf9c8aab4dc001331ba33/tile_1786012561868.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64abf9c8aab4dc001331ba33</series-id>
-    <sub-title>El misterio de Pale Horse</sub-title>
-    <category>Thriller</category>
-    <category>Series</category>
+  <programme start="20261201012143 +0000" stop="20261201030943 +0000" channel="Pluto TV Western">
+    <title>Billy Dos Sombreros</title>
+    <episode-num system="original-air-date">19740101000000 +0000</episode-num>
+    <desc>En un pueblo del Oeste, el sheriff recibe la orden de localizar y capturar a dos fugitivos por su participación en el atraco a un banco.</desc>
+    <icon src="https://images.pluto.tv/episodes/637226c41ac5b40013b7628f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19740101</date>
+    <series-id system="pluto">637226c31ac5b40013b76287</series-id>
+    <category>Western</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261130075100 +0000" stop="20261130094400 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: Asesinato en Mesopotamia</title>
@@ -15836,8 +15820,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>Asesinato en Mesopotamia</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130094400 +0000" stop="20261130113100 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: Cinco cerditos</title>
@@ -15849,8 +15833,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>Cinco cerditos</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130113100 +0000" stop="20261130131800 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: Un triste ciprés</title>
@@ -15862,8 +15846,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>Un triste ciprés</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130131800 +0000" stop="20261130150000 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Miss Marple ES: El geranio azul</title>
@@ -15875,8 +15859,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">64abf9c8aab4dc001331ba33</series-id>
     <sub-title>El geranio azul</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130150000 +0000" stop="20261130165200 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: Muerte en el Nilo</title>
@@ -15888,8 +15872,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>Muerte en el Nilo</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130165200 +0000" stop="20261130183900 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: Sangre en la piscina</title>
@@ -15901,8 +15885,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>20040101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>Sangre en la piscina</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130183900 +0000" stop="20261130202700 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Poirot ES: El misterio del tren azul</title>
@@ -15914,8 +15898,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">648192f0662d03001b575fa0</series-id>
     <sub-title>El misterio del tren azul</sub-title>
-    <category>Thriller</category>
     <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130202700 +0000" stop="20261130221000 +0000" channel="Poirot y Miss Marple">
     <title>Agatha Christie: Miss Marple ES: El secreto de los Chimneys</title>
@@ -15927,19 +15911,34 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">64abf9c8aab4dc001331ba33</series-id>
     <sub-title>El secreto de los Chimneys</sub-title>
+    <category>Series</category>
     <category>Thriller</category>
-    <category>Series</category>
   </programme>
-  <programme start="20261130050000 +0000" stop="20261130090000 +0000" channel="El Mueble">
-    <title>EL MUEBLE</title>
-    <live/>
-    <episode-num system="original-air-date">20261130050000 +0000</episode-num>
-    <desc>tbc</desc>
-    <icon src="https://images.pluto.tv/series/694403b563f946a2ce49d2b0/tile_1794493654879.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+  <programme start="20261130221000 +0000" stop="20261130235700 +0000" channel="Poirot y Miss Marple">
+    <title>Agatha Christie: Poirot ES: Cartas sobre la mesa</title>
+    <episode-num system="onscreen">S10E1002</episode-num>
+    <episode-num system="pluto">64886f5993485d0013861ca1</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Uno de los hombres más ricos de todo Londres, el enigmático señor Shaitana, invita al detective Poirot a su mansión junto con otras siete personas. Entre todos ellos, se esconden cuatro asesinos.</desc>
+    <icon src="https://images.pluto.tv/series/648192f0662d03001b575fa0/tile_1786012561886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
-    <series-id system="pluto">694403b563f946a2ce49d2b0</series-id>
+    <series-id system="pluto">648192f0662d03001b575fa0</series-id>
+    <sub-title>Cartas sobre la mesa</sub-title>
     <category>Series</category>
-    <category>Home &amp; Lifestyle</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261130235700 +0000" stop="20261201014400 +0000" channel="Poirot y Miss Marple">
+    <title>Agatha Christie: Poirot ES: Después del funeral</title>
+    <episode-num system="onscreen">S10E1003</episode-num>
+    <episode-num system="pluto">64886f5c93485d0013861e1e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Los servicios de Hércules Poirot son contratados para investigar la muerte de Richard Abernethie, patriarca de la familia. Un cambio en su testamento y el reparto de la fortuna parecen ser la clave.</desc>
+    <icon src="https://images.pluto.tv/series/648192f0662d03001b575fa0/tile_1786012561886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">648192f0662d03001b575fa0</series-id>
+    <sub-title>Después del funeral</sub-title>
+    <category>Series</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261130090000 +0000" stop="20261130130000 +0000" channel="El Mueble">
     <title>EL MUEBLE</title>
@@ -15989,6 +15988,17 @@ sobrevivir a las duras condiciones.</desc>
     <title>EL MUEBLE</title>
     <live/>
     <episode-num system="original-air-date">20261201010000 +0000</episode-num>
+    <desc>tbc</desc>
+    <icon src="https://images.pluto.tv/series/694403b563f946a2ce49d2b0/tile_1794493654879.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">694403b563f946a2ce49d2b0</series-id>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201090000 +0000" channel="El Mueble">
+    <title>EL MUEBLE</title>
+    <live/>
+    <episode-num system="original-air-date">20261201050000 +0000</episode-num>
     <desc>tbc</desc>
     <icon src="https://images.pluto.tv/series/694403b563f946a2ce49d2b0/tile_1794493654879.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
@@ -49489,58 +49499,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261130050739 +0000" stop="20261130060439 +0000" channel="Pluto TV Animales">
-    <title>Frank de la jungla: Momentos inéditos</title>
-    <episode-num system="onscreen">S02E18</episode-num>
-    <episode-num system="pluto">61c066e7f30167001a6326d2</episode-num>
-    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
-    <desc>En este programa con imágenes inéditas de la primera y segunda temporada, Frank Cuesta se enfrenta a su mayor enemigo, aquel que es capaz de quitarle el sueño, el agua. Y para ello, bucea en el Acuario de Bangkok rodeado de tiburones.</desc>
-    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20110101</date>
-    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
-    <sub-title>Momentos inéditos</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130060439 +0000" stop="20261130070239 +0000" channel="Pluto TV Animales">
-    <title>Frank de la jungla: Perdido en Costa Rica I</title>
-    <episode-num system="onscreen">S03E19</episode-num>
-    <episode-num system="pluto">61c066eff30167001a632756</episode-num>
-    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
-    <desc>Frank vuelve a descubrir las especies más exóticas de la selva costarricense, donde encuentra una espectacular "arca de Noé". En esta primera parte, el aventurero se enfrenta a una serpiente de cascabel.</desc>
-    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20120101</date>
-    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
-    <sub-title>Perdido en Costa Rica I</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130070239 +0000" stop="20261130080039 +0000" channel="Pluto TV Animales">
-    <title>Frank de la jungla: Perdido en Costa Rica II</title>
-    <episode-num system="onscreen">S03E20</episode-num>
-    <episode-num system="pluto">61c066eff30167001a632738</episode-num>
-    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
-    <desc>Segunda parte del viaje de Frank y su equipo por la selva de Costa Rica, en la que sigue encontrando aniamlaes de lo más variado, desde un puercoespín mexicano hasta un vampiro.</desc>
-    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20120101</date>
-    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
-    <sub-title>Perdido en Costa Rica II</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130080039 +0000" stop="20261130085839 +0000" channel="Pluto TV Animales">
-    <title>Frank de la jungla: Adiós Costa Rica y vuelta a Bangkok</title>
-    <episode-num system="onscreen">S03E21</episode-num>
-    <episode-num system="pluto">61c066f0f30167001a632764</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Segunda parte del viaje de Frank y su equipo por la selva de Costa Rica, en la que sigue encontrando animales de lo más variado, desde un puercoespín mexicano hasta un vampiro.</desc>
-    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
-    <sub-title>Adiós Costa Rica y vuelta a Bangkok</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme start="20261130085839 +0000" stop="20261130095539 +0000" channel="Pluto TV Animales">
     <title>Frank de la jungla: Un Río llamado Mekong</title>
     <episode-num system="onscreen">S03E22</episode-num>
@@ -49723,44 +49681,44 @@ sobrevivir a las duras condiciones.</desc>
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme start="20261130055435 +0000" stop="20261130065345 +0000" channel="Pluto TV Diseño">
-    <title>Espacio Para Mejorar</title>
-    <episode-num system="onscreen">S13E02</episode-num>
-    <episode-num system="pluto">689dc3199017101f058e7411</episode-num>
+  <programme start="20261130224039 +0000" stop="20261130233839 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Vida de Frank en Bangkok - Parte 1</title>
+    <episode-num system="onscreen">S02E12</episode-num>
+    <episode-num system="pluto">61c066e7f30167001a6326aa</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Las expectativas de Laura hacia Dermot eran altas, pero llevar la construcción a la etapa inicial fue complicado debido al presupuesto ajustado.</desc>
-    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <desc>Conoceremos minuto a minuto la vida de Frank Cuesta en Bangkok, la ciudad donde vive  junto a su familia desde hace doce  años. Frank, según su esposa y amigos más cercanos, vive las 24 horas del día pendiente del teléfono.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
-    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
-    <sub-title>Howth</sub-title>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Vida de Frank en Bangkok - Parte 1</sub-title>
     <category>Series</category>
-    <category>Home &amp; Lifestyle</category>
+    <category>Documentary</category>
   </programme>
-  <programme start="20261130065345 +0000" stop="20261130075236 +0000" channel="Pluto TV Diseño">
-    <title>Espacio Para Mejorar</title>
-    <episode-num system="onscreen">S13E03</episode-num>
-    <episode-num system="pluto">689dc31c9017101f058ed600</episode-num>
+  <programme start="20261130233839 +0000" stop="20261201003639 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Viaje Animal  - Parte 1</title>
+    <episode-num system="onscreen">S02E13</episode-num>
+    <episode-num system="pluto">61c066e6f30167001a63269a</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Paul y Hilary realmente quieren modernizar la casa, originalmente construida en los años 70, pero deben ser inteligentes con su presupuesto.</desc>
-    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <desc>Para Frank Cuesta los insectos también son una especie de animales digna de estudio. A pesar de su tamaño, ocuparán una parte destacada de este viaje por su importancia para la supervivencia de todo el ecosistema de la selva.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
-    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
-    <sub-title>Blessington</sub-title>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Viaje Animal  - Parte 1</sub-title>
     <category>Series</category>
-    <category>Home &amp; Lifestyle</category>
+    <category>Documentary</category>
   </programme>
-  <programme start="20261130075236 +0000" stop="20261130085053 +0000" channel="Pluto TV Diseño">
-    <title>Espacio Para Mejorar</title>
-    <episode-num system="onscreen">S13E04</episode-num>
-    <episode-num system="pluto">689dc48163893d441ebffa8a</episode-num>
-    <episode-num system="original-air-date">20230101000000 +0000</episode-num>
-    <desc>Dermot tiene un desafío, ya que debe trabajar con un presupuesto ajustado de 210,000 € y tiene mucho que hacer para cumplir con lo que Jim y Mary quieren.</desc>
-    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20230101</date>
-    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
-    <sub-title>Thurles</sub-title>
+  <programme start="20261201003639 +0000" stop="20261201013539 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Osos</title>
+    <episode-num system="onscreen">S02E14</episode-num>
+    <episode-num system="pluto">61dbf26aafe81f001a22b3f7</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Tailandia es uno de los pocos lugares del mundo donde vive un curioso y extraño ejemplar de oso: el Oso del Sol. Es más pequeño que el Oso Pardo y se caracteriza por tener una lengua extremadamente larga que utiliza para coger la miel de los panales.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Osos</sub-title>
     <category>Series</category>
-    <category>Home &amp; Lifestyle</category>
+    <category>Documentary</category>
   </programme>
   <programme start="20261130085053 +0000" stop="20261130094952 +0000" channel="Pluto TV Diseño">
     <title>Espacio Para Mejorar</title>
@@ -49957,10 +49915,44 @@ sobrevivir a las duras condiciones.</desc>
     <category>Series</category>
     <category>Home &amp; Lifestyle</category>
   </programme>
-  <programme start="20261130073000 +0000" stop="20261130090000 +0000" channel="Wild Earth">
-    <title>Escápate a la Naturaleza</title>
-    <desc>Baja el ritmo y sumérgete en la naturaleza con hermosas imágenes y sonidos de la vida silvestre.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1789912448_0_20260419T164246087Z_58_imageprocessorclient-tvplus-linear-74d4c47476-9297p.jpeg"/>
+  <programme start="20261130221633 +0000" stop="20261130230511 +0000" channel="Pluto TV Diseño">
+    <title>Extreme Makeover Home Edition USA</title>
+    <episode-num system="onscreen">S07E17</episode-num>
+    <episode-num system="pluto">6aabdbe1f5794482344ab506</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Depende de Ty y del equipo de diseño construir la casa de los sueños de Sherman.</desc>
+    <icon src="https://images.pluto.tv/series/6aaa9e244996e40ab25625eb/tile_1789566500994.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6aaa9e244996e40ab25625eb</series-id>
+    <sub-title>La familia Heathcock</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261130230511 +0000" stop="20261201000255 +0000" channel="Pluto TV Diseño">
+    <title>Espacio Para Mejorar</title>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <episode-num system="pluto">689dbd794f8d4a9917fc6198</episode-num>
+    <episode-num system="original-air-date">20190101000000 +0000</episode-num>
+    <desc>David y Nessa Conlon acaban de comprar este bungalow independiente de varios niveles, construido en los años 90.</desc>
+    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20190101</date>
+    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
+    <sub-title>Athgarvan, Condado de Kildare</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261201000255 +0000" stop="20261201010154 +0000" channel="Pluto TV Diseño">
+    <title>Espacio Para Mejorar</title>
+    <episode-num system="onscreen">S13E05</episode-num>
+    <episode-num system="pluto">689dc5eb2eb4d0c1a4579a67</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Conor y Amy son una pareja joven que ha decidido echar raíces juntos renovando una antigua granja.</desc>
+    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
+    <sub-title>Tullamore</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
   </programme>
   <programme start="20261130090000 +0000" stop="20261130110000 +0000" channel="Wild Earth">
     <title>EN VIVO en el Abrevadero</title>
@@ -51621,71 +51613,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261130055756 +0000" stop="20261130062456 +0000" channel="Pluto TV Historia">
-    <title>Historia del automóvil: 50 años de Porsche 911</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">608939cedffcc4001a9a7c82</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>El Porsche 911. Estos tres números representan la leyenda, el mito y el sentimiento. Un motor V6 trasero boxer y un diseño único lo convierten en un coche deportivo icónico. La Historia del Automóvil explica el secreto de este vehículo.</desc>
-    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
-    <sub-title>50 años de Porsche 911</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130062456 +0000" stop="20261130065256 +0000" channel="Pluto TV Historia">
-    <title>Historia del automóvil: Audi Quattro</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">608939cfdffcc4001a9a7ced</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Es el coche que cambió el mundo de los coches: el Audi Quattro. Por primera vez, la tracción a las cuatro ruedas no sólo se encuentra en un coche de serie, sino también en un coche de rallye.</desc>
-    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
-    <sub-title>Audi Quattro</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130065256 +0000" stop="20261130072056 +0000" channel="Pluto TV Historia">
-    <title>Historia del automóvil: Chevrolet</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">608939cddffcc4001a9a7c13</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Corvette, Camaro, Impala... ¿hay alguien que no sepa de estos coches de ensueño americanos? El foco de la historia del automóvil de hoy es, por supuesto, la historia de la marca Chevrolet y el último modelo de Chevrolet Corvette.</desc>
-    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
-    <sub-title>Chevrolet</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130072056 +0000" stop="20261130074756 +0000" channel="Pluto TV Historia">
-    <title>Historia del automóvil: Mercedes SL</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">608939ccdffcc4001a9a7bb5</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Desde los años 50 el Mercedes SL ha sido considerado la leyenda de los coches deportivos.  Desde el legendario 300SL, la serie SL ha sido todo innovación y deportividad.  SL es la abreviatura alemana de Super Leicht - super ligero.</desc>
-    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
-    <sub-title>Mercedes SL</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130074756 +0000" stop="20261130081456 +0000" channel="Pluto TV Historia">
-    <title>Historia del automóvil: Ford Mustang</title>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <episode-num system="pluto">608939cfdffcc4001a9a7cd3</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Es el icono de todos los sedanes deportivos y descapotables. Ningún otro coche representa el estilo de vida de los 60 como el Ford Mustang.</desc>
-    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
-    <sub-title>Ford Mustang</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme start="20261130081456 +0000" stop="20261130091656 +0000" channel="Pluto TV Historia">
     <title>Cuba, Wild Island of the Caribbean</title>
     <episode-num system="original-air-date">20040101000000 +0000</episode-num>
@@ -51872,6 +51799,32 @@ sobrevivir a las duras condiciones.</desc>
     <category>Action</category>
     <category>Adventure</category>
     <category>Movie</category>
+  </programme>
+  <programme start="20261130225456 +0000" stop="20261201000039 +0000" channel="Pluto TV Historia">
+    <title>Memoria Negra</title>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <episode-num system="pluto">6a9149478cc64f2b2b172a50</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El 19 de noviembre de 1929 se produjo en el municipio de Sant Jordi, Mallorca, uno de los crímenes más recordados de la historia de las Islas Baleares.</desc>
+    <icon src="https://images.pluto.tv/series/5f7c4d1db06bf7001adb2b4d/tile_1793796435999.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">5f7c4d1db06bf7001adb2b4d</series-id>
+    <sub-title>El Crimen de Sant Jordi</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261201000039 +0000" stop="20261201010534 +0000" channel="Pluto TV Historia">
+    <title>Memoria Negra</title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="pluto">6a9149472714ce5192e306d8</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El 17 de agosto de 1987 un empleado de un vertedero de Ciutadella, Menorca, realizaría un macabro hallazgo.</desc>
+    <icon src="https://images.pluto.tv/series/5f7c4d1db06bf7001adb2b4d/tile_1793796435999.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">5f7c4d1db06bf7001adb2b4d</series-id>
+    <sub-title>El Asesinato de Veronique Bousbib</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
   </programme>
 	<programme start="20261130000100 +0100" stop="20261130004000 +0100" channel="Escapa TV">
     <title>Viajeras con B</title>
@@ -52985,45 +52938,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>16</value>
 		</rating>
 	</programme>
-  <programme start="20261130054209 +0000" stop="20261130063908 +0000" channel="Ciudadanos por el mundo">
-    <title>Latinos por el Mundo: Dubai</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">65f15eb13d3e45001475f3e7</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Visitamos la ciudad Emirati de Dubái, en la que conviven rascacielos con desierto, lujo con austeridad, una ciudad llena de contrastes, la tierra del petroleo, llegamos en busca de latinos que nos cuenten su historia y que nos descubran los secretos.</desc>
-    <icon src="https://images.pluto.tv/series/65f15e993d3e45001475e72c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">65f15e993d3e45001475e72c</series-id>
-    <sub-title>Dubai</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130063908 +0000" stop="20261130074208 +0000" channel="Ciudadanos por el mundo">
-    <title>Aragoneses por el mundo: Miami (EEUU)</title>
-    <episode-num system="onscreen">S12E169</episode-num>
-    <episode-num system="pluto">64c391aeab3edd0013312ee6</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
-    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
-    <sub-title>Miami (EEUU)</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261130074208 +0000" stop="20261130084708 +0000" channel="Ciudadanos por el mundo">
-    <title>Aragoneses por el mundo: Transilvania</title>
-    <episode-num system="onscreen">S15E209</episode-num>
-    <episode-num system="pluto">64c1cfa774cd18001a7d6e13</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
-    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
-    <sub-title>Transilvania</sub-title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme start="20261130084708 +0000" stop="20261130094808 +0000" channel="Ciudadanos por el mundo">
     <title>Aragoneses por el mundo: Burdeos y Nantes (Francia)</title>
     <episode-num system="onscreen">S15E214</episode-num>
@@ -53203,6 +53117,45 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
     <sub-title>Bogotá (Colombia)</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130222008 +0000" stop="20261130232108 +0000" channel="Ciudadanos por el mundo">
+    <title>Aragoneses por el mundo: Región de Alsacia (Francia)</title>
+    <episode-num system="onscreen">S16E224</episode-num>
+    <episode-num system="pluto">64c8eb62e135660013258805</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
+    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
+    <sub-title>Región de Alsacia (Francia)</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130232108 +0000" stop="20261201002408 +0000" channel="Ciudadanos por el mundo">
+    <title>Aragoneses por el mundo: Lisboa</title>
+    <episode-num system="onscreen">S19E250</episode-num>
+    <episode-num system="pluto">64c9168fd0d0320013562f56</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
+    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
+    <sub-title>Lisboa</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261201002408 +0000" stop="20261201012108 +0000" channel="Ciudadanos por el mundo">
+    <title>Aragoneses por el mundo: Ottawa y Montreal (Canadá)</title>
+    <episode-num system="onscreen">S15E208</episode-num>
+    <episode-num system="pluto">64c1e78b631581001360876e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
+    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
+    <sub-title>Ottawa y Montreal (Canadá)</sub-title>
     <category>Series</category>
     <category>Documentary</category>
   </programme>
@@ -54982,45 +54935,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>TP</value>
 		</rating>
 	</programme>
-  <programme start="20261130054304 +0000" stop="20261130063402 +0000" channel="Pluto TV Cocina">
-    <title>A Bocados Verano</title>
-    <episode-num system="onscreen">S03E05</episode-num>
-    <episode-num system="pluto">6adb642df5794482341bb42f</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Arroz de costilla con chorizo</desc>
-    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
-    <sub-title>Episodio 5</sub-title>
-    <category>Series</category>
-    <category>Food &amp; Cooking</category>
-  </programme>
-  <programme start="20261130063402 +0000" stop="20261130072456 +0000" channel="Pluto TV Cocina">
-    <title>A Bocados Verano</title>
-    <episode-num system="onscreen">S03E06</episode-num>
-    <episode-num system="pluto">6adb65944452050dd59b39b7</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Cogollos aliñados a la plancha con bonito y pesto + gazpacho de melón</desc>
-    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
-    <sub-title>Episodio 6</sub-title>
-    <category>Series</category>
-    <category>Food &amp; Cooking</category>
-  </programme>
-  <programme start="20261130072456 +0000" stop="20261130082017 +0000" channel="Pluto TV Cocina">
-    <title>A Bocados Verano</title>
-    <episode-num system="onscreen">S03E07</episode-num>
-    <episode-num system="pluto">6adb67009abe27364c479908</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Tacos de albóndigas con maíz y pico de gallo</desc>
-    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
-    <sub-title>Episodio 7</sub-title>
-    <category>Series</category>
-    <category>Food &amp; Cooking</category>
-  </programme>
   <programme start="20261130082017 +0000" stop="20261130091653 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
     <episode-num system="onscreen">S03E08</episode-num>
@@ -55031,8 +54945,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 8</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130091653 +0000" stop="20261130101259 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55044,8 +54958,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 9</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130101259 +0000" stop="20261130110148 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55057,8 +54971,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 10</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130110148 +0000" stop="20261130115652 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55070,8 +54984,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 11</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130115652 +0000" stop="20261130124455 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55083,8 +54997,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 12</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130124455 +0000" stop="20261130134211 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55096,8 +55010,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 13</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130134211 +0000" stop="20261130142842 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55109,8 +55023,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 14</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130142842 +0000" stop="20261130152706 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55122,8 +55036,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 15</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130152706 +0000" stop="20261130161706 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55135,8 +55049,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 16</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130161706 +0000" stop="20261130171220 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55148,8 +55062,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 17</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130171220 +0000" stop="20261130181108 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55161,8 +55075,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 18</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130181108 +0000" stop="20261130190730 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55174,8 +55088,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 19</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130190730 +0000" stop="20261130200503 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55187,8 +55101,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 20</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130200503 +0000" stop="20261130210134 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55200,8 +55114,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 21</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130210134 +0000" stop="20261130215655 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55213,8 +55127,8 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 22</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
   <programme start="20261130215655 +0000" stop="20261130225118 +0000" channel="Pluto TV Cocina">
     <title>A Bocados Verano</title>
@@ -55226,8 +55140,47 @@ sobrevivir a las duras condiciones.</desc>
     <date>00010101</date>
     <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
     <sub-title>Episodio 23</sub-title>
-    <category>Series</category>
     <category>Food &amp; Cooking</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261130225118 +0000" stop="20261130234752 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E24</episode-num>
+    <episode-num system="pluto">6adb9f3973415cc4ae605729</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Lenguado a la grenoblesa</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 24</sub-title>
+    <category>Food &amp; Cooking</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261130234752 +0000" stop="20261201004458 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E25</episode-num>
+    <episode-num system="pluto">6adba0ab73415cc4ae636f8e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Kebab casero de pollo con patatas deluxe</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 25</sub-title>
+    <category>Food &amp; Cooking</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261201004458 +0000" stop="20261201013421 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E26</episode-num>
+    <episode-num system="pluto">6adba2097a5624e68d74f030</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Hamburguesa de arroz, lentejas y berenjena</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 26</sub-title>
+    <category>Food &amp; Cooking</category>
+    <category>Series</category>
   </programme>
 	<programme start="20261130020600 +0100" stop="20261130023200 +0100" channel="AMC Living">
     <title>Castillos y palacios de Europa T1 E8</title>
@@ -57163,45 +57116,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261130054603 +0000" stop="20261130064503 +0000" channel="Top Gear">
-    <title>Top Gear: Temporada 12, Episodio 3</title>
-    <episode-num system="onscreen">S12E03</episode-num>
-    <episode-num system="pluto">65363616bdf3cf000889e16d</episode-num>
-    <episode-num system="original-air-date">20081116000000 +0000</episode-num>
-    <desc>El equipo intenta hacer que un coche de segunda mano recorra la pista de pruebas tan rápido como una nueva berlina deportiva.</desc>
-    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20081116</date>
-    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
-    <sub-title>Temporada 12, Episodio 3</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261130064503 +0000" stop="20261130074503 +0000" channel="Top Gear">
-    <title>Top Gear: Temporada 12, Episodio 4</title>
-    <episode-num system="onscreen">S12E04</episode-num>
-    <episode-num system="pluto">6536362367bd1a0008432793</episode-num>
-    <episode-num system="original-air-date">20081123000000 +0000</episode-num>
-    <desc>¿Pueden los muchachos ir de Suiza al noroeste de Inglaterra con un solo depósito?</desc>
-    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20081123</date>
-    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
-    <sub-title>Temporada 12, Episodio 4</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261130074503 +0000" stop="20261130084503 +0000" channel="Top Gear">
-    <title>Top Gear: Temporada 12, Episodio 5</title>
-    <episode-num system="onscreen">S12E05</episode-num>
-    <episode-num system="pluto">6536362f2cf13100083dc3d4</episode-num>
-    <episode-num system="original-air-date">20081130000000 +0000</episode-num>
-    <desc>Richard celebra el 40 cumpleaños del Ferrari Daytona en la Riviera italiana.</desc>
-    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20081130</date>
-    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
-    <sub-title>Temporada 12, Episodio 5</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-  </programme>
   <programme start="20261130084503 +0000" stop="20261130094603 +0000" channel="Top Gear">
     <title>Top Gear: Temporada 12, Episodio 6</title>
     <episode-num system="onscreen">S12E06</episode-num>
@@ -57394,6 +57308,45 @@ sobrevivir a las duras condiciones.</desc>
     <date>20100103</date>
     <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
     <sub-title>Temporada 14, Episodio 7</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130223403 +0000" stop="20261130232403 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 15, Episodio 1</title>
+    <episode-num system="onscreen">S15E01</episode-num>
+    <episode-num system="pluto">653637827312a400080a028a</episode-num>
+    <episode-num system="original-air-date">20100101000000 +0000</episode-num>
+    <desc>James May le asigna al caballo de batalla favorito de Top Gear, el Toyota Hilux pick up, una última tarea tratando de que llegue hasta un volcán activo en Islandia y El Stig rompe la pisa con el nuevo Bentley Continental Supersports.</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20100101</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 15, Episodio 1</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130232403 +0000" stop="20261201001503 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 15, Episodio 2</title>
+    <episode-num system="onscreen">S15E02</episode-num>
+    <episode-num system="pluto">6536379567bd1a0008432c4c</episode-num>
+    <episode-num system="original-air-date">20100101000000 +0000</episode-num>
+    <desc>Jeremy Clarkson, Richard Hammond y James May tratan de encontrar un trío de coches que sean similares en la pista de carrera y para llevar a una familia de tiendas, todo por un presupuesto de 5000 £.</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20100101</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 15, Episodio 2</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261201001503 +0000" stop="20261201010503 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 15, Episodio 3</title>
+    <episode-num system="onscreen">S15E03</episode-num>
+    <episode-num system="pluto">653637b2bdf3cf000889e3e9</episode-num>
+    <episode-num system="original-air-date">20100101000000 +0000</episode-num>
+    <desc>Jeremy Clarkson, Richard Hammond y James May prueban el Aston Martin Rapide, el Porsche Panamera Turbo y el Maserati Quattroporte buscando encontra el supercoche de cuatro plazas más estupendo del mundo.</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20100101</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 15, Episodio 3</sub-title>
     <category>Series</category>
     <category>Sports</category>
   </programme>
@@ -107504,6 +107457,457 @@ sobrevivir a las duras condiciones.</desc>
     <rating system="ES">
       <value>TP</value>
     </rating>
+  </programme>
+  <programme start="20261130060000 +0000" stop="20261130075700 +0000" channel="Pluto TV Cine Comedia">
+    <title>El Gruñón</title>
+    <episode-num system="original-air-date">20140101000000 +0000</episode-num>
+    <desc>Un arisco anciano choca con su nuera cuando, a consecuencia de una caída, tenga que trasladarse a vivir con la familia de su hijo a Helsinki. Su nuera es una mujer de carrera que no tiene tiempo para perder con un cascarrabias.</desc>
+    <icon src="https://images.pluto.tv/episodes/61c1dda042817b001a8bb049/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20140101</date>
+    <series-id system="pluto">61c1dd9b42817b001a8bb043</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130050827 +0000" stop="20261130064110 +0000" channel="Pluto TV Cine Comedias Románticas">
+    <title>Aprendiz de gigoló</title>
+    <episode-num system="original-air-date">20130831000000 +0000</episode-num>
+    <desc>Un hombre convence a su amigo para trabajar como gigoló, lo que provoca situaciones cómicas y complicadas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130831</date>
+    <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130064110 +0000" stop="20261130083527 +0000" channel="Pluto TV Cine Comedias Románticas">
+    <title>La felicidad nunca viene sola</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un músico conoce a una mujer con una vida muy distinta y ambos se enamoran.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130043045 +0000" stop="20261130065445 +0000" channel="Pluto TV Cine Romántico">
+    <title>La señorita Julia</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130065445 +0000" stop="20261130082851 +0000" channel="Pluto TV Cine Romántico">
+    <title>Hierro 3</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Tae-suk, que okupa casas, encuentra a Sun-hwa, maltratada por su marido. Ella se une a su vida errante hasta que son descubiertos. Tras ser encarcelado, él la busca para recuperarla.</desc>
+    <icon src="https://images.pluto.tv/episodes/698b0a132d86f8753525c984/poster_1770719764438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">698b0a112d86f8753525c964</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Independent Drama</category>
+  </programme>
+  <programme start="20261130045001 +0000" stop="20261130063759 +0000" channel="Pluto TV Cine Drama">
+    <title>La sombra del cazador</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un joven periodista, un cámara y un desacreditado corresponsal de guerra emprenden una misión no autorizada para encontrar al delincuente de guerra más buscado de Bosnia.</desc>
+    <icon src="https://images.pluto.tv/episodes/67582a8b091e240013522ebd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">67582a89091e240013522e9c</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Independent Drama</category>
+  </programme>
+  <programme start="20261130063759 +0000" stop="20261130082923 +0000" channel="Pluto TV Cine Drama">
+    <title>La ola</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El experimento de un profesor de instituto para demostrar a sus alumnos cómo es la vida bajo una dictadura se descontrola terriblemente cuando forma una unidad social con vida propia.</desc>
+    <icon src="https://images.pluto.tv/episodes/679b88b578a22200133892f5/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">679b88b378a22200133892d1</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Independent Drama</category>
+  </programme>
+  <programme start="20261130055510 +0000" stop="20261130074710 +0000" channel="Pluto TV Cine Clásico">
+    <title>Las manos de Orlac</title>
+    <episode-num system="original-air-date">19240101000000 +0000</episode-num>
+    <desc>Un famoso pianista pierde ambas manos en un accidente. Sin saberlo le ponen nuevas manos que una vez fueron las de un asesino.</desc>
+    <icon src="https://images.pluto.tv/episodes/615eaaeb74755c001a4ca357/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19240101</date>
+    <series-id system="pluto">615eaaea74755c001a4ca351</series-id>
+    <category>Biographical Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261130054631 +0000" stop="20261130074501 +0000" channel="Pluto TV Cine Estelar">
+    <title>Afterglow</title>
+    <episode-num system="original-air-date">19970511000000 +0000</episode-num>
+    <desc>En Montreal, Jeffrey está a punto de cerrar otro negocio. Su esposa Marianne se siente frustrada por no poder ser madre. En la ciudad, vive Lucky, que está casado con Phyllis. Cuando Marianne contrata a Lucky, la vida de los 4 dará un giro.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a0af401fcc735ec75f24dab/poster_1779102722132.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19970511</date>
+    <series-id system="pluto">6a0af400fcc735ec75f24d8a</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130044912 +0000" stop="20261130062810 +0000" channel="Pluto TV Cine Acción">
+    <title>Gangster Nº 1</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un mafioso recuerda su ascenso en el Londres de los años sesenta. La ambición y la envidia lo llevan a traicionar a su mentor, Freddie Mays, para convertirse en el gánster más temido de la ciudad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
+    <category>Action</category>
+    <category>Adventure</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261130062810 +0000" stop="20261130085043 +0000" channel="Pluto TV Cine Acción">
+    <title>El gran golpe</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una banda liderada por Macao Park planea un gran golpe en un casino. Pero sin honor entre ladrones, cada uno trama su propio plan para quedarse con el botín.</desc>
+    <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">698b0656aa2e52840230d750</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261130043739 +0000" stop="20261130072839 +0000" channel="Pluto TV Western">
+    <title>¡Agáchate, maldito!</title>
+    <episode-num system="original-air-date">19710101000000 +0000</episode-num>
+    <desc>Un bandido de mala muerte y un experto en explosivos del IRA se rebelan contra el gobierno existente y se convierten en héroes de la Revolución Mexicana.</desc>
+    <icon src="https://images.pluto.tv/episodes/636e449936d64a00145940ea/poster_1769194449083.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19710101</date>
+    <series-id system="pluto">636e449836d64a00145940e2</series-id>
+    <category>Movie</category>
+    <category>Western</category>
+  </programme>
+  <programme start="20261130072839 +0000" stop="20261130085758 +0000" channel="Pluto TV Western">
+    <title>El discípulo del diablo</title>
+    <episode-num system="original-air-date">19590101000000 +0000</episode-num>
+    <desc>Adaptación de una obra de Bernard Shaw basada en hechos ocurridos en 1777. Durante la Guerra de Independencia de los EEUU surgió una estrecha amistad entre un colono americano y un pastor protestante inglés.</desc>
+    <icon src="https://images.pluto.tv/episodes/64fee969020c540013075227/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19590101</date>
+    <series-id system="pluto">64fee968020c540013075209</series-id>
+    <category>Movie</category>
+    <category>Best of British Humor</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261130041500 +0000" stop="20261130060800 +0000" channel="Poirot y Miss Marple">
+    <title>Agatha Christie: Poirot ES: Maldad bajo el sol</title>
+    <episode-num system="onscreen">S08E801</episode-num>
+    <episode-num system="pluto">64903261fafd830013ecff33</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Hércules Poirot pasa sus vacaciones en una pequeña isla, estación balnearia del sur de Inglaterra, donde comparte un tranquilo hotel con otros turistas. Uno de ellos, la bella actriz Arlena Marshall.</desc>
+    <icon src="https://images.pluto.tv/series/648192f0662d03001b575fa0/tile_1786012561886.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">648192f0662d03001b575fa0</series-id>
+    <sub-title>Maldad bajo el sol</sub-title>
+    <category>Thriller</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261130060800 +0000" stop="20261130075100 +0000" channel="Poirot y Miss Marple">
+    <title>Agatha Christie: Miss Marple ES: El misterio de Pale Horse</title>
+    <episode-num system="onscreen">S05E501</episode-num>
+    <episode-num system="pluto">64ad3a716315810013f369f9</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>La señorita Marple recibe una misteriosa carta de un viejo amigo, el padre Gorman, el mismo día que él muere. En la carta hay una serie de nombres y un pasaje de la Biblia.</desc>
+    <icon src="https://images.pluto.tv/series/64abf9c8aab4dc001331ba33/tile_1786012561868.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64abf9c8aab4dc001331ba33</series-id>
+    <sub-title>El misterio de Pale Horse</sub-title>
+    <category>Thriller</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261130050000 +0000" stop="20261130090000 +0000" channel="El Mueble">
+    <title>EL MUEBLE</title>
+    <live/>
+    <episode-num system="original-air-date">20261130050000 +0000</episode-num>
+    <desc>tbc</desc>
+    <icon src="https://images.pluto.tv/series/694403b563f946a2ce49d2b0/tile_1794493654879.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">694403b563f946a2ce49d2b0</series-id>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261130050739 +0000" stop="20261130060439 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Momentos inéditos</title>
+    <episode-num system="onscreen">S02E18</episode-num>
+    <episode-num system="pluto">61c066e7f30167001a6326d2</episode-num>
+    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
+    <desc>En este programa con imágenes inéditas de la primera y segunda temporada, Frank Cuesta se enfrenta a su mayor enemigo, aquel que es capaz de quitarle el sueño, el agua. Y para ello, bucea en el Acuario de Bangkok rodeado de tiburones.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20110101</date>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Momentos inéditos</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130060439 +0000" stop="20261130070239 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Perdido en Costa Rica I</title>
+    <episode-num system="onscreen">S03E19</episode-num>
+    <episode-num system="pluto">61c066eff30167001a632756</episode-num>
+    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
+    <desc>Frank vuelve a descubrir las especies más exóticas de la selva costarricense, donde encuentra una espectacular "arca de Noé". En esta primera parte, el aventurero se enfrenta a una serpiente de cascabel.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20120101</date>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Perdido en Costa Rica I</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130070239 +0000" stop="20261130080039 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Perdido en Costa Rica II</title>
+    <episode-num system="onscreen">S03E20</episode-num>
+    <episode-num system="pluto">61c066eff30167001a632738</episode-num>
+    <episode-num system="original-air-date">20120101000000 +0000</episode-num>
+    <desc>Segunda parte del viaje de Frank y su equipo por la selva de Costa Rica, en la que sigue encontrando aniamlaes de lo más variado, desde un puercoespín mexicano hasta un vampiro.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20120101</date>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Perdido en Costa Rica II</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130080039 +0000" stop="20261130085839 +0000" channel="Pluto TV Animales">
+    <title>Frank de la jungla: Adiós Costa Rica y vuelta a Bangkok</title>
+    <episode-num system="onscreen">S03E21</episode-num>
+    <episode-num system="pluto">61c066f0f30167001a632764</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Segunda parte del viaje de Frank y su equipo por la selva de Costa Rica, en la que sigue encontrando animales de lo más variado, desde un puercoespín mexicano hasta un vampiro.</desc>
+    <icon src="https://images.pluto.tv/series/61c066d8f30167001a6325bf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">61c066d8f30167001a6325bf</series-id>
+    <sub-title>Adiós Costa Rica y vuelta a Bangkok</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130055435 +0000" stop="20261130065345 +0000" channel="Pluto TV Diseño">
+    <title>Espacio Para Mejorar</title>
+    <episode-num system="onscreen">S13E02</episode-num>
+    <episode-num system="pluto">689dc3199017101f058e7411</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Las expectativas de Laura hacia Dermot eran altas, pero llevar la construcción a la etapa inicial fue complicado debido al presupuesto ajustado.</desc>
+    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
+    <sub-title>Howth</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261130065345 +0000" stop="20261130075236 +0000" channel="Pluto TV Diseño">
+    <title>Espacio Para Mejorar</title>
+    <episode-num system="onscreen">S13E03</episode-num>
+    <episode-num system="pluto">689dc31c9017101f058ed600</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Paul y Hilary realmente quieren modernizar la casa, originalmente construida en los años 70, pero deben ser inteligentes con su presupuesto.</desc>
+    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
+    <sub-title>Blessington</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261130075236 +0000" stop="20261130085053 +0000" channel="Pluto TV Diseño">
+    <title>Espacio Para Mejorar</title>
+    <episode-num system="onscreen">S13E04</episode-num>
+    <episode-num system="pluto">689dc48163893d441ebffa8a</episode-num>
+    <episode-num system="original-air-date">20230101000000 +0000</episode-num>
+    <desc>Dermot tiene un desafío, ya que debe trabajar con un presupuesto ajustado de 210,000 € y tiene mucho que hacer para cumplir con lo que Jim y Mary quieren.</desc>
+    <icon src="https://images.pluto.tv/series/689dbaa8fd92ab53e8e218d4/tile_1790722807808.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20230101</date>
+    <series-id system="pluto">689dbaa8fd92ab53e8e218d4</series-id>
+    <sub-title>Thurles</sub-title>
+    <category>Series</category>
+    <category>Home &amp; Lifestyle</category>
+  </programme>
+  <programme start="20261130073000 +0000" stop="20261130090000 +0000" channel="Wild Earth">
+    <title>Escápate a la Naturaleza</title>
+    <desc>Baja el ritmo y sumérgete en la naturaleza con hermosas imágenes y sonidos de la vida silvestre.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQO570425A_1789912448_0_20260419T164246087Z_58_imageprocessorclient-tvplus-linear-74d4c47476-9297p.jpeg"/>
+  </programme>
+  <programme start="20261130055756 +0000" stop="20261130062456 +0000" channel="Pluto TV Historia">
+    <title>Historia del automóvil: 50 años de Porsche 911</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">608939cedffcc4001a9a7c82</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El Porsche 911. Estos tres números representan la leyenda, el mito y el sentimiento. Un motor V6 trasero boxer y un diseño único lo convierten en un coche deportivo icónico. La Historia del Automóvil explica el secreto de este vehículo.</desc>
+    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
+    <sub-title>50 años de Porsche 911</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130062456 +0000" stop="20261130065256 +0000" channel="Pluto TV Historia">
+    <title>Historia del automóvil: Audi Quattro</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">608939cfdffcc4001a9a7ced</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Es el coche que cambió el mundo de los coches: el Audi Quattro. Por primera vez, la tracción a las cuatro ruedas no sólo se encuentra en un coche de serie, sino también en un coche de rallye.</desc>
+    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
+    <sub-title>Audi Quattro</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130065256 +0000" stop="20261130072056 +0000" channel="Pluto TV Historia">
+    <title>Historia del automóvil: Chevrolet</title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="pluto">608939cddffcc4001a9a7c13</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Corvette, Camaro, Impala... ¿hay alguien que no sepa de estos coches de ensueño americanos? El foco de la historia del automóvil de hoy es, por supuesto, la historia de la marca Chevrolet y el último modelo de Chevrolet Corvette.</desc>
+    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
+    <sub-title>Chevrolet</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130072056 +0000" stop="20261130074756 +0000" channel="Pluto TV Historia">
+    <title>Historia del automóvil: Mercedes SL</title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="pluto">608939ccdffcc4001a9a7bb5</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Desde los años 50 el Mercedes SL ha sido considerado la leyenda de los coches deportivos.  Desde el legendario 300SL, la serie SL ha sido todo innovación y deportividad.  SL es la abreviatura alemana de Super Leicht - super ligero.</desc>
+    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
+    <sub-title>Mercedes SL</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130074756 +0000" stop="20261130081456 +0000" channel="Pluto TV Historia">
+    <title>Historia del automóvil: Ford Mustang</title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="pluto">608939cfdffcc4001a9a7cd3</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Es el icono de todos los sedanes deportivos y descapotables. Ningún otro coche representa el estilo de vida de los 60 como el Ford Mustang.</desc>
+    <icon src="https://images.pluto.tv/series/608939c7dffcc4001a9a7b4b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">608939c7dffcc4001a9a7b4b</series-id>
+    <sub-title>Ford Mustang</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130054209 +0000" stop="20261130063908 +0000" channel="Ciudadanos por el mundo">
+    <title>Latinos por el Mundo: Dubai</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">65f15eb13d3e45001475f3e7</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Visitamos la ciudad Emirati de Dubái, en la que conviven rascacielos con desierto, lujo con austeridad, una ciudad llena de contrastes, la tierra del petroleo, llegamos en busca de latinos que nos cuenten su historia y que nos descubran los secretos.</desc>
+    <icon src="https://images.pluto.tv/series/65f15e993d3e45001475e72c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">65f15e993d3e45001475e72c</series-id>
+    <sub-title>Dubai</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130063908 +0000" stop="20261130074208 +0000" channel="Ciudadanos por el mundo">
+    <title>Aragoneses por el mundo: Miami (EEUU)</title>
+    <episode-num system="onscreen">S12E169</episode-num>
+    <episode-num system="pluto">64c391aeab3edd0013312ee6</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
+    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
+    <sub-title>Miami (EEUU)</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130074208 +0000" stop="20261130084708 +0000" channel="Ciudadanos por el mundo">
+    <title>Aragoneses por el mundo: Transilvania</title>
+    <episode-num system="onscreen">S15E209</episode-num>
+    <episode-num system="pluto">64c1cfa774cd18001a7d6e13</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aragoneses por el mundo es un programa documental que rastrea el mundo en busca de ciudadanos aragoneses y nos acerca a sus historias.</desc>
+    <icon src="https://images.pluto.tv/series/64c130c6ba8eeb001358bf7d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c130c6ba8eeb001358bf7d</series-id>
+    <sub-title>Transilvania</sub-title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261130054304 +0000" stop="20261130063402 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E05</episode-num>
+    <episode-num system="pluto">6adb642df5794482341bb42f</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Arroz de costilla con chorizo</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 5</sub-title>
+    <category>Series</category>
+    <category>Food &amp; Cooking</category>
+  </programme>
+  <programme start="20261130063402 +0000" stop="20261130072456 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <episode-num system="pluto">6adb65944452050dd59b39b7</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Cogollos aliñados a la plancha con bonito y pesto + gazpacho de melón</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 6</sub-title>
+    <category>Series</category>
+    <category>Food &amp; Cooking</category>
+  </programme>
+  <programme start="20261130072456 +0000" stop="20261130082017 +0000" channel="Pluto TV Cocina">
+    <title>A Bocados Verano</title>
+    <episode-num system="onscreen">S03E07</episode-num>
+    <episode-num system="pluto">6adb67009abe27364c479908</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Tacos de albóndigas con maíz y pico de gallo</desc>
+    <icon src="https://images.pluto.tv/series/6ada143a73415cc4aef9430c/tile_1792676945229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6ada143a73415cc4aef9430c</series-id>
+    <sub-title>Episodio 7</sub-title>
+    <category>Series</category>
+    <category>Food &amp; Cooking</category>
+  </programme>
+  <programme start="20261130054603 +0000" stop="20261130064503 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 12, Episodio 3</title>
+    <episode-num system="onscreen">S12E03</episode-num>
+    <episode-num system="pluto">65363616bdf3cf000889e16d</episode-num>
+    <episode-num system="original-air-date">20081116000000 +0000</episode-num>
+    <desc>El equipo intenta hacer que un coche de segunda mano recorra la pista de pruebas tan rápido como una nueva berlina deportiva.</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20081116</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 12, Episodio 3</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130064503 +0000" stop="20261130074503 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 12, Episodio 4</title>
+    <episode-num system="onscreen">S12E04</episode-num>
+    <episode-num system="pluto">6536362367bd1a0008432793</episode-num>
+    <episode-num system="original-air-date">20081123000000 +0000</episode-num>
+    <desc>¿Pueden los muchachos ir de Suiza al noroeste de Inglaterra con un solo depósito?</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20081123</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 12, Episodio 4</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130074503 +0000" stop="20261130084503 +0000" channel="Top Gear">
+    <title>Top Gear: Temporada 12, Episodio 5</title>
+    <episode-num system="onscreen">S12E05</episode-num>
+    <episode-num system="pluto">6536362f2cf13100083dc3d4</episode-num>
+    <episode-num system="original-air-date">20081130000000 +0000</episode-num>
+    <desc>Richard celebra el 40 cumpleaños del Ferrari Daytona en la Riviera italiana.</desc>
+    <icon src="https://images.pluto.tv/series/63048ee5946347001bf27bc1/tile_1774006560964.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20081130</date>
+    <series-id system="pluto">63048ee5946347001bf27bc1</series-id>
+    <sub-title>Temporada 12, Episodio 5</sub-title>
+    <category>Series</category>
+    <category>Sports</category>
   </programme>
 	<programme start="20261129065900 +0100" stop="20261129110100 +0100" channel="LA 1">
     <title>Noticias 24H</title>
