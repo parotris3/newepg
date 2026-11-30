@@ -300,6 +300,7 @@ Dviaje,Dviaje
 family-rakuten-tv,Rakuten Navidad
 1-1-travel,1+1 Travel
 Oficios Perdidos,Oficios Perdidos
+Travelxp,Travelxp
 """
 
     nombre_popup1, logo_popup1 = obtener_datos_canal(4955)
