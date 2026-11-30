@@ -772,6 +772,10 @@
     <display-name>1+1 Travel</display-name>
     <icon src="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/2bf4afaa-84ba-4516-b834-797836251900.png" />
   </channel>
+  <channel id="Travelxp">
+    <display-name>Travelxp</display-name>
+    <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/f1a10be1-4a3b-4fc8-af24-07bbcb1f9090.png" />
+  </channel>
 	<programme start="20261130075000 +0100" stop="20261130103500 +0100" channel="LA 1">
     <title>La hora de La 1: La hora de la actualidad T10 E236</title>
     <sub-title>2026 | +16</sub-title>
@@ -107456,6 +107460,879 @@ sobrevivir a las duras condiciones.</desc>
     <category lang="es">Estilo de vida</category>
     <rating system="ES">
       <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261129234500 +0100" stop="20261130001501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E03 Mochila Acre, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130001501 +0100" stop="20261130004501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Nazareth, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130004501 +0100" stop="20261130011501 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E04 Xplora España Valencia 1</sub-title>
+    <desc lang="es">Alex encuentra un pedazo de África llamado Bioparc en la tercera ciudad más grande de España, Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130011501 +0100" stop="20261130014501 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E09 Costa Rica te llama Manuel Antonio</sub-title>
+    <desc lang="es">En la región de Manuel Antonio en Costa Rica, la búsqueda de vida silvestre de Genevieve la lleva desde la selva tropical hasta el océano.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130014501 +0100" stop="20261130021501 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E04 Viajar Mexico Merida</sub-title>
+    <desc lang="es">En la histórica ciudad de Mérida, Charlie muestra las piscinas subterráneas, que narran historias de creencias mayas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130021501 +0100" stop="20261130024502 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E05 Mochila Jerusalem, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130024502 +0100" stop="20261130031502 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E05 Viajar Mexico Cancun</sub-title>
+    <desc lang="es">Lugares secretos para bucear, lagunas ocultas, antiguas ruinas mayas: hay mucho más en la península de Yucatán que Cancún y Playa del Carmen.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130031502 +0100" stop="20261130034502 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E05 Xplora España Valencia 2</sub-title>
+    <desc lang="es">Ya sea el acuario marino más grande de Europa o una plaza de toros, Alex encuentra la elegancia moderna de España y el encanto del viejo mundo en Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130034502 +0100" stop="20261130041502 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E10 Costa Rica te llama Corcovado</sub-title>
+    <desc lang="es">Guiada por un irresistible llamado a la aventura, la joven viajera estadounidense Genevieve Sexton se adentra en las profundidades de Costa Rica.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130041502 +0100" stop="20261130044502 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E06 Mochila Eilat, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130044502 +0100" stop="20261130051502 +0100" channel="Travelxp">
+    <title lang="es">Xp Guide</title>
+    <sub-title lang="es">S01 : E01 Guía XP Oslo 1, Noruega</sub-title>
+    <desc lang="es">Oslo es la más antigua de las capitales escandinavas; Con una rica historia que se remonta a más de 1000 años, los monumentos icónicos de la ciudad revelan a los visitantes su evolución a través de los tiempos. Elisha realiza un recorrido para ver algunos de ellos, como el magnífico Castillo de Arkeshus, un castillo medieval que fue construido para proteger Oslo pero que en su lugar se usó como prisión, y el Ayuntamiento de Oslo, el centro administrativo de la ciudad que alberga la entrega anual del Nobel. Ceremonia del premio de la paz.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130051502 +0100" stop="20261130054501 +0100" channel="Travelxp">
+    <title lang="es">World Heritage</title>
+    <sub-title lang="es">S01 : E01 Herencia Mundial Delhi</sub-title>
+    <desc lang="es">Hojee las páginas de la historia mientras se propone explorar y comprender la arquitectura de los monumentos islámicos construidos a partir del siglo XI en Delhi.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130054501 +0100" stop="20261130061501 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E05 Viajar Mexico Cancun</sub-title>
+    <desc lang="es">Lugares secretos para bucear, lagunas ocultas, antiguas ruinas mayas: hay mucho más en la península de Yucatán que Cancún y Playa del Carmen.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130061501 +0100" stop="20261130064501 +0100" channel="Travelxp">
+    <title lang="es">Xp Guide</title>
+    <sub-title lang="es">S01 : E02 Guía XP Oslo 2, Noruega</sub-title>
+    <desc lang="es">Quizás el período más famoso de la historia de Noruega fue la época vikinga. Lejos de ser simples invasores bárbaros y con hachas, los vikingos eran marinos nórdicos que dejaron un gran impacto en la historia europea a través del comercio, la colonización y la exploración remota. Durante la visita de Elisha a Oslo, queda asombrada por los extraordinarios y bien diseñados barcos vikingos en un museo, donde conoce historias fascinantes sobre la vida de los vikingos.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130064501 +0100" stop="20261130071501 +0100" channel="Travelxp">
+    <title lang="es">Xp Guide</title>
+    <sub-title lang="es">S01 : E52 Guía XP Muscat</sub-title>
+    <desc lang="es">Muscat, que se extiende a lo largo de casi 25 kilómetros a lo largo de la costa de Omán, combina el glamour del nuevo mundo y el encanto del viejo mundo para brindar a los visitantes una muestra de la verdadera Arabia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130071501 +0100" stop="20261130074501 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E07 Viajar Mexico Oaxaca</sub-title>
+    <desc lang="es">Charlie presenta las artesanías indígenas de Oaxaca, incluidas las criaturas caprichosas con una historia única.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130074501 +0100" stop="20261130081500 +0100" channel="Travelxp">
+    <title lang="es">World Spas</title>
+    <sub-title lang="es">S01 : E10 Spas del Mundo Evason Ma'in, Jordán</sub-title>
+    <desc lang="es">En el Evason Ma'In Resort en Jordania, Jamie prueba los tratamientos de spa Srubis que aprovechan las propiedades curativas de las cercanas aguas termales de Hammamat Ma'In.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130081500 +0100" stop="20261130084500 +0100" channel="Travelxp">
+    <title lang="es">City Breaks</title>
+    <sub-title lang="es">S01 : E24 Espacios en la Ciudad Bikaner</sub-title>
+    <desc lang="es">Bikaner es conocida por la mayoría de la gente como la ciudad de los bocadillos salados de fama mundial. Sin embargo, cuando Asmita va allí para un viaje relámpago, descubre que hay mucho más en la Ciudad Roja de Rajasthan de lo que parece. Desde las pinturas en miniatura que se pueden encontrar en las paredes de palacios y mansiones de toda la ciudad hasta la elaborada arquitectura de los antiguos havelis de comerciantes, descubre que Bikaner es un paraíso para los amantes del arte.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130084500 +0100" stop="20261130091500 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E01 Xplora España Barcelona 1</sub-title>
+    <desc lang="es">Desde la tierra del sagrado estadio Camp Nou hasta la capital catalana con increíbles mariscos, Barcelona es una ciudad con muchos matices.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130091500 +0100" stop="20261130094500 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E01 Viajar Mexico La Baja</sub-title>
+    <desc lang="es">El viaje de Charlie a través de México comienza en La Paz, un lugar tranquilo ubicado en el Mar de Cortés que a menudo se ve eclipsado por Cabo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130094500 +0100" stop="20261130101500 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E01 Mochila Tel Aviv, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130101500 +0100" stop="20261130104500 +0100" channel="Travelxp">
+    <title lang="es">City Breaks</title>
+    <sub-title lang="es">S01 : E21 Espacios en la Ciudad Narlai &amp; Jawai</sub-title>
+    <desc lang="es">La necesidad de un breve y refrescante descanso lleva a Asmita a una pintoresca aldea en Rajasthan, donde la vida no parece haber cambiado mucho desde el siglo XV. Por un lado, prueba el lujo en lo que una vez fue la mansión de caza de la realeza de Jodhpur y, por otro lado, se entrega al estilo de vida sencillo de los residentes de las aldeas cercanas. Sin embargo, lo más destacado de su viaje es una sorpresa que le espera en un antiguo pozo escalonado.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130104500 +0100" stop="20261130111500 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E02 Viajar Mexico Loreto</sub-title>
+    <desc lang="es">La gente acude en masa a Cabo para disfrutar de unas vacaciones perfectas en la playa. Sin embargo, Charlie conoce otro lado del objetivo: el lado lleno de acción.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130111500 +0100" stop="20261130114500 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E02 Xplora España Barcelona 2</sub-title>
+    <desc lang="es">Barcelona fue el lienzo del arquitecto de renombre mundial Antoni Gaudí, quien marcó la ciudad con sus fantásticas creaciones.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130114500 +0100" stop="20261130121500 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E02 Mochila Caesarea, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130121500 +0100" stop="20261130124501 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E03 Viajar Mexico Campeche</sub-title>
+    <desc lang="es">Desde lagunas llenas de delfines hasta el encanto colonial, Charlie presenta los tesoros del estado menos visitado de la península de Yucatán, Campeche</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130124501 +0100" stop="20261130131501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E03 Mochila Acre, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130131501 +0100" stop="20261130134501 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E03 Xplora España Madrid</sub-title>
+    <desc lang="es">Mientras recorre la escena artística de Madrid y disfruta de la animación de un mercado local, Alex se siente envuelto por la energía de esta joven ciudad europea.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130134501 +0100" stop="20261130141500 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E13 Grandiosos Hoteles del Mundo The Residence</sub-title>
+    <desc lang="es">Frieshia siente la magia de Mauricio a través de la combinación única de modernidad y tradición que ofrece el resort de lujo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130141500 +0100" stop="20261130144500 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E05 Viajar Mexico Cancun</sub-title>
+    <desc lang="es">Lugares secretos para bucear, lagunas ocultas, antiguas ruinas mayas: hay mucho más en la península de Yucatán que Cancún y Playa del Carmen.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130144500 +0100" stop="20261130151501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E05 Mochila Jerusalem, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130151501 +0100" stop="20261130154501 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E10 Costa Rica te llama Corcovado</sub-title>
+    <desc lang="es">Guiada por un irresistible llamado a la aventura, la joven viajera estadounidense Genevieve Sexton se adentra en las profundidades de Costa Rica.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130154501 +0100" stop="20261130161501 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E05 Xplora España Valencia 2</sub-title>
+    <desc lang="es">Ya sea el acuario marino más grande de Europa o una plaza de toros, Alex encuentra la elegancia moderna de España y el encanto del viejo mundo en Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130161501 +0100" stop="20261130164501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E06 Mochila Eilat, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130164501 +0100" stop="20261130171500 +0100" channel="Travelxp">
+    <title lang="es">Xp Guide</title>
+    <sub-title lang="es">S01 : E01 Guía XP Oslo 1, Noruega</sub-title>
+    <desc lang="es">Oslo es la más antigua de las capitales escandinavas; Con una rica historia que se remonta a más de 1000 años, los monumentos icónicos de la ciudad revelan a los visitantes su evolución a través de los tiempos. Elisha realiza un recorrido para ver algunos de ellos, como el magnífico Castillo de Arkeshus, un castillo medieval que fue construido para proteger Oslo pero que en su lugar se usó como prisión, y el Ayuntamiento de Oslo, el centro administrativo de la ciudad que alberga la entrega anual del Nobel. Ceremonia del premio de la paz.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130171500 +0100" stop="20261130174500 +0100" channel="Travelxp">
+    <title lang="es">World Heritage</title>
+    <sub-title lang="es">S01 : E01 Herencia Mundial Delhi</sub-title>
+    <desc lang="es">Hojee las páginas de la historia mientras se propone explorar y comprender la arquitectura de los monumentos islámicos construidos a partir del siglo XI en Delhi.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130174500 +0100" stop="20261130181500 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E05 Viajar Mexico Cancun</sub-title>
+    <desc lang="es">Lugares secretos para bucear, lagunas ocultas, antiguas ruinas mayas: hay mucho más en la península de Yucatán que Cancún y Playa del Carmen.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130181500 +0100" stop="20261130184500 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E04 Viajar Mexico Merida</sub-title>
+    <desc lang="es">En la histórica ciudad de Mérida, Charlie muestra las piscinas subterráneas, que narran historias de creencias mayas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130184500 +0100" stop="20261130191501 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E04 Xplora España Valencia 1</sub-title>
+    <desc lang="es">Alex encuentra un pedazo de África llamado Bioparc en la tercera ciudad más grande de España, Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130191501 +0100" stop="20261130194501 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E09 Costa Rica te llama Manuel Antonio</sub-title>
+    <desc lang="es">En la región de Manuel Antonio en Costa Rica, la búsqueda de vida silvestre de Genevieve la lleva desde la selva tropical hasta el océano.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130194501 +0100" stop="20261130201501 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Nazareth, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130201501 +0100" stop="20261130204501 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E04 Viajar Mexico Merida</sub-title>
+    <desc lang="es">En la histórica ciudad de Mérida, Charlie muestra las piscinas subterráneas, que narran historias de creencias mayas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130204501 +0100" stop="20261130211502 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E04 Xplora España Valencia 1</sub-title>
+    <desc lang="es">Alex encuentra un pedazo de África llamado Bioparc en la tercera ciudad más grande de España, Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130211502 +0100" stop="20261130214502 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E09 Costa Rica te llama Manuel Antonio</sub-title>
+    <desc lang="es">En la región de Manuel Antonio en Costa Rica, la búsqueda de vida silvestre de Genevieve la lleva desde la selva tropical hasta el océano.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130214502 +0100" stop="20261130221502 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Nazareth, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130221502 +0100" stop="20261130224502 +0100" channel="Travelxp">
+    <title lang="es">Viajar Mexico</title>
+    <sub-title lang="es">S01 : E04 Viajar Mexico Merida</sub-title>
+    <desc lang="es">En la histórica ciudad de Mérida, Charlie muestra las piscinas subterráneas, que narran historias de creencias mayas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130224502 +0100" stop="20261130231503 +0100" channel="Travelxp">
+    <title lang="es">Xplore Spain</title>
+    <sub-title lang="es">S01 : E04 Xplora España Valencia 1</sub-title>
+    <desc lang="es">Alex encuentra un pedazo de África llamado Bioparc en la tercera ciudad más grande de España, Valencia.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130231503 +0100" stop="20261130234503 +0100" channel="Travelxp">
+    <title lang="es">Costa Rica Calling</title>
+    <sub-title lang="es">S01 : E09 Costa Rica te llama Manuel Antonio</sub-title>
+    <desc lang="es">En la región de Manuel Antonio en Costa Rica, la búsqueda de vida silvestre de Genevieve la lleva desde la selva tropical hasta el océano.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261130234503 +0100" stop="20261201000005 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Nazareth, Israel</sub-title>
+    <desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201000005 +0100" stop="20261201003005 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201003005 +0100" stop="20261201010006 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201010006 +0100" stop="20261201013007 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201013007 +0100" stop="20261201020008 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201020008 +0100" stop="20261201023009 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201023009 +0100" stop="20261201030009 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201030009 +0100" stop="20261201033010 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201033010 +0100" stop="20261201040011 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201040011 +0100" stop="20261201043012 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201043012 +0100" stop="20261201050013 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201050013 +0100" stop="20261201053014 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201053014 +0100" stop="20261201060014 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201060014 +0100" stop="20261201063015 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201063015 +0100" stop="20261201070016 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201070016 +0100" stop="20261201073017 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201073017 +0100" stop="20261201080018 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201080018 +0100" stop="20261201083019 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201083019 +0100" stop="20261201090019 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201090019 +0100" stop="20261201093020 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201093020 +0100" stop="20261201100021 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201100021 +0100" stop="20261201103022 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201103022 +0100" stop="20261201110023 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201110023 +0100" stop="20261201113023 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201113023 +0100" stop="20261201120024 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201120024 +0100" stop="20261201123025 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201123025 +0100" stop="20261201130026 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201130026 +0100" stop="20261201133027 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201133027 +0100" stop="20261201140027 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201140027 +0100" stop="20261201143028 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201143028 +0100" stop="20261201150029 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201150029 +0100" stop="20261201153030 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201153030 +0100" stop="20261201160031 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201160031 +0100" stop="20261201163031 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201163031 +0100" stop="20261201170032 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201170032 +0100" stop="20261201173033 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201173033 +0100" stop="20261201180034 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201180034 +0100" stop="20261201183035 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201183035 +0100" stop="20261201190036 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201190036 +0100" stop="20261201193037 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201193037 +0100" stop="20261201200037 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201200037 +0100" stop="20261201203038 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201203038 +0100" stop="20261201210039 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201210039 +0100" stop="20261201213040 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201213040 +0100" stop="20261201220041 +0100" channel="Travelxp">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201220041 +0100" stop="20261201223041 +0100" channel="Travelxp">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201223041 +0100" stop="20261201230042 +0100" channel="Travelxp">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201230042 +0100" stop="20261201233043 +0100" channel="Travelxp">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261201233043 +0100" stop="20261202000000 +0100" channel="Travelxp">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
     </rating>
   </programme>
   <programme start="20261130060000 +0000" stop="20261130075700 +0000" channel="Pluto TV Cine Comedia">
