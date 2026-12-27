@@ -1,3 +1,0 @@
-# Fuente: https://raw.githubusercontent.com/parotris3/epg-popups/refs/heads/main/popups.xml
-M+ Thriller,M+ Thriller,https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MTHRI
-M+ Navidad,M+ Navidad,https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MNAVID
