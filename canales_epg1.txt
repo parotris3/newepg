@@ -35,6 +35,7 @@ pocoyo,Pocoyó,https://images-0.rakuten.tv/storage/global-live-channel/translati
 h2o-friends-sp,H2O &amp; Friends,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/f4fd769b-d24f-418e-9f05-3abff01db5b5.png
 las-tres-mellizas,Las tres mellizas,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/9f920607-4b8e-4baf-9963-28311983dc48.png
 baby-shark-tv,BABY SHARK TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/dc09b67f-ecd9-4ef0-81b5-abf2f63ed26e-baby-shark-tv-1643365877.png
+family-rakuten-tv,En Familia - Rakuten TV,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/059062c5-01da-49be-8f3e-bc21f09c1466.png
 stingray-exitos-latinos,Stingray Exitos Latinos,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/5e27dee4-ed1c-4025-a8e6-59be4ea510a5.png
 stingray-total-hits-spain,Stingray Total Hits Spain,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/3e7ecca9-1b96-4c61-9801-9c472d09a892.png
 that-s-90s00s,That's 90s00s,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/37f099f3-5247-4ed5-ba94-22058d027acf.png
@@ -77,7 +78,6 @@ surf-channel,Surf Channel,https://images-1.rakuten.tv/storage/global-live-channe
 glory-kickboxing,GLORY Kickboxing,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/f7ff571e-aa81-41ce-a131-cf6f9a5cb3de.png
 billiards-tv,World Billiards TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/f700e9a8-f1dc-4b40-8f3f-a387cfceb0d8-world-billiards-tv-1654685118.png
 fuel-tv-new,FUEL TV,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7215f877-03fa-406e-8b2e-2422eae88563.png
-rally-tv-fast,Rally.TV FAST+,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/a318356b-5202-4077-a700-806a8fa0bbd7.png
 inter-24-7-eng,INTER 24/7,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/9863bd8c-3eec-475f-a4de-ff079eb1f771.png
 man-city-24-7,Man City 24/7,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/902e4fb0-6097-45c2-9624-bef4fb37dec5.png
 mypadel-tv,MyPadel TV,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/1d0ef8cf-7463-4088-9a24-ee34e01bead6.png
@@ -117,7 +117,6 @@ verdi-tv,Verdi TV,https://images-1.rakuten.tv/storage/global-live-channel/transl
 dark-matter-es-new,Dark Matter,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/663e3442-a530-4431-bf55-7e465cb519c4.png
 cine-friki,Cine Friki,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/a2ab230b-eb4e-427a-a233-440263f92745.png
 mytime-movie-network-spanish,MyTime Movie Network,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork_negative/d3b1e728-ef8e-4dc6-b2ee-dd668a44bae4-mytime-movie-network-1643366410.png
-family-rakuten-tv,Navidad - Rakuten TV,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/1a67c634-2e6a-442d-9eb8-8f489f2caae5.png
 thriller-rakuten-tv,Thrillers - Rakuten TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/71338730-9b8c-4ef6-9ab9-2c3cfcdf7dfd.png
 sci-fi-rakuten-tv,Sci-Fi - Rakuten TV,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/04ac7530-32fc-45cb-b8f8-7f73f34105e4.png
 spanish-cinema-rakuten-tv,Cine Español - Rakuten TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/2da65634-f27e-48f9-8f3b-a03bd31cbade.png
